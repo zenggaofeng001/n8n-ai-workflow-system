@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>n8n 控制面板测试</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #0f172a;
+            color: white;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            background: linear-gradient(90deg, #3b82f6 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .info-box {
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .btn {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            border: none;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 500;
+            font-size: 16px;
+            margin: 10px;
+            transition: transform 0.2s;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+        .status {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+        .status.ok {
+            background: rgba(16, 185, 129, 0.2);
+            color: #10b981;
+        }
+        .status.error {
+            background: rgba(239, 68, 68, 0.2);
+            color: #ef4444;
+        }
+        code {
+            background: rgba(255,255,255,0.1);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'JetBrains Mono', monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎛️ n8n 智能控制面板 - 测试页面</h1>
+        
+        <div class="info-box">
+            <h2>📋 安装状态检查</h2>
+            <p>
+                Docker API 代理: 
+                <span id="proxy-status" class="status">检查中...</span>
+            </p>
+            <p>
+                Docker 连接: 
+                <span id="docker-status" class="status">检查中...</span>
+            </p>
+            <p>
+                容器数量: 
+                <span id="container-count" style="color: #60a5fa; font-weight: 600;">-</span>
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h2>🚀 快速开始</h2>
+            <p><strong>步骤 1:</strong> 安装 Tampermonkey 浏览器扩展</p>
+            <p><strong>步骤 2:</strong> 将 <code>n8n-control-panel.user.js</code> 添加到 Tampermonkey</p>
+            <p><strong>步骤 3:</strong> 访问 <a href="http://localhost:5679" target="_blank" style="color: #60a5fa;">http://localhost:5679</a></p>
+            <p><strong>步骤 4:</strong> 按 <code>Ctrl+Shift+M</code> 打开控制面板</p>
+        </div>
+
+        <div class="info-box">
+            <h2>🧪 API 测试</h2>
+            <button class="btn" onclick="testAPI()">🔍 测试 Docker API</button>
+            <button class="btn" onclick="openN8n()">🚀 打开 n8n</button>
+            <button class="btn" onclick="openDocs()">📚 查看文档</button>
+            <div id="test-result" style="margin-top: 20px; padding: 15px; background: rgba(255,255,255,0.05); border-radius: 8px; display: none;">
+                <pre id="test-output" style="margin: 0; overflow-x: auto;"></pre>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <h2>📖 使用说明</h2>
+            <ul style="line-height: 1.8;">
+                <li>在 n8n 页面按 <code>Ctrl+Shift+M</code> 打开控制面板</li>
+                <li>按 <code>Esc</code> 关闭控制面板</li>
+                <li>点击"刷新状态"更新容器信息</li>
+                <li>点击"重启 n8n"重启 n8n 容器</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // 检查服务状态
+        async function checkStatus() {
+            try {
+                const response = await fetch('http://localhost:8888/health');
+                const data = await response.json();
+                
+                document.getElementById('proxy-status').textContent = '✅ 运行中';
+                document.getElementById('proxy-status').className = 'status ok';
+                
+                if (data.docker_connected) {
+                    document.getElementById('docker-status').textContent = '✅ 已连接';
+                    document.getElementById('docker-status').className = 'status ok';
+                    
+                    // 获取容器数量
+                    const containers = await fetch('http://localhost:8888/docker/containers');
+                    const containerData = await containers.json();
+                    document.getElementById('container-count').textContent = containerData.length;
+                } else {
+                    document.getElementById('docker-status').textContent = '❌ 未连接';
+                    document.getElementById('docker-status').className = 'status error';
+                }
+            } catch (error) {
+                document.getElementById('proxy-status').textContent = '❌ 未运行';
+                document.getElementById('proxy-status').className = 'status error';
+                document.getElementById('docker-status').textContent = '❌ 无法检查';
+                document.getElementById('docker-status').className = 'status error';
+            }
+        }
+
+        // 测试 API
+        async function testAPI() {
+            const resultDiv = document.getElementById('test-result');
+            const outputPre = document.getElementById('test-output');
+            resultDiv.style.display = 'block';
+            outputPre.textContent = '正在测试...';
+
+            try {
+                const response = await fetch('http://localhost:8888/docker/containers');
+                const data = await response.json();
+                outputPre.textContent = JSON.stringify(data.slice(0, 3), null, 2);
+            } catch (error) {
+                outputPre.textContent = '错误: ' + error.message;
+            }
+        }
+
+        function openN8n() {
+            window.open('http://localhost:5679', '_blank');
+        }
+
+        function openDocs() {
+            window.open('http://localhost:3000', '_blank');
+        }
+
+        // 页面加载时检查状态
+        checkStatus();
+        setInterval(checkStatus, 5000);
+    </script>
+</body>
+</html>

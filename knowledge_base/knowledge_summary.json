@@ -1,0 +1,64 @@
+{
+  "generated_at": "2025-12-06T10:46:21.668526",
+  "categories": {
+    "mcp_workflows": {
+      "path": "knowledge_base\\mcp_workflows",
+      "file_count": 1,
+      "files": [
+        "mcp_examples.json"
+      ]
+    },
+    "claude_examples": {
+      "path": "knowledge_base\\claude_examples",
+      "file_count": 1,
+      "files": [
+        "workflow_patterns.json"
+      ]
+    },
+    "official_docs": {
+      "path": "knowledge_base\\official_docs",
+      "file_count": 0,
+      "files": []
+    },
+    "community_cases": {
+      "path": "knowledge_base\\community_cases",
+      "file_count": 0,
+      "files": []
+    },
+    "tutorials": {
+      "path": "knowledge_base\\tutorials",
+      "file_count": 0,
+      "files": []
+    },
+    "templates": {
+      "path": "knowledge_base\\templates",
+      "file_count": 0,
+      "files": []
+    },
+    "best_practices": {
+      "path": "knowledge_base\\best_practices",
+      "file_count": 1,
+      "files": [
+        "best_practices.json"
+      ]
+    }
+  },
+  "total_files": 3,
+  "key_topics": [
+    "Claude + n8n MCP 工作流生成",
+    "AI Agent 编排",
+    "LangChain 集成",
+    "向量数据库应用",
+    "工作流自动化模式",
+    "MCP 服务器开发",
+    "最佳实践和案例"
+  ],
+  "learning_path": [
+    "1. 理解 n8n 基础概念和节点",
+    "2. 学习 AI Agent 和 LangChain",
+    "3. 掌握 MCP 协议和集成",
+    "4. 实践 Claude 工作流生成",
+    "5. 优化和调试技巧",
+    "6. 高级模式和最佳实践"
+  ]
+}

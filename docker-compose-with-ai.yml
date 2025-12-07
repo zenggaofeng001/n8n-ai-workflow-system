@@ -1,0 +1,54 @@
+version: '3.8'
+
+services:
+  # n8n 主服务
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: n8n-with-ai
+    restart: unless-stopped
+    ports:
+      - "5679:5678"
+    environment:
+      - N8N_BASIC_AUTH_ACTIVE=false
+      - N8N_HOST=localhost
+      - N8N_PORT=5678
+      - N8N_PROTOCOL=http
+      - WEBHOOK_URL=http://localhost:5679/
+    volumes:
+      - n8n_data:/home/node/.n8n
+    networks:
+      - n8n-network
+
+  # AI 后端服务
+  n8n-ai-backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.ai-backend
+    container_name: n8n-ai-backend
+    restart: unless-stopped
+    ports:
+      - "8020:8020"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - GEMINI_MODEL=gemini-2.0-flash-exp
+      - N8N_API=http://n8n:5678/api/v1
+      - PORT=8020
+    volumes:
+      - ./n8n-all-nodes.json:/app/n8n-all-nodes.json:ro
+      - ./n8n-langchain-nodes.json:/app/n8n-langchain-nodes.json:ro
+    depends_on:
+      - n8n
+    networks:
+      - n8n-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8020/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+volumes:
+  n8n_data:
+
+networks:
+  n8n-network:
+    driver: bridge

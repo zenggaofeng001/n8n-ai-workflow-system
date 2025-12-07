@@ -1,0 +1,83 @@
+{
+  "last_updated": "2025-12-06 13:46:17",
+  "total_patterns": 5,
+  "patterns": [
+    {
+      "name": "Trigger → Process → Action",
+      "description": "最基本的工作流模式",
+      "nodes": [
+        "Trigger",
+        "Data Processing",
+        "Action"
+      ],
+      "example": "Schedule Trigger → HTTP Request → Slack",
+      "use_cases": [
+        "定时任务",
+        "数据同步",
+        "通知发送"
+      ]
+    },
+    {
+      "name": "Webhook → AI → Response",
+      "description": "AI 处理模式",
+      "nodes": [
+        "Webhook",
+        "AI Agent",
+        "Respond to Webhook"
+      ],
+      "example": "Webhook → OpenAI → Respond",
+      "use_cases": [
+        "AI 客服",
+        "智能问答",
+        "内容生成"
+      ]
+    },
+    {
+      "name": "Trigger → Branch → Merge",
+      "description": "条件分支模式",
+      "nodes": [
+        "Trigger",
+        "IF/Switch",
+        "Multiple Actions",
+        "Merge"
+      ],
+      "example": "Webhook → IF → [Action A, Action B] → Merge",
+      "use_cases": [
+        "条件处理",
+        "多路分发",
+        "复杂逻辑"
+      ]
+    },
+    {
+      "name": "Data Source → Transform → Store",
+      "description": "ETL 模式",
+      "nodes": [
+        "Data Source",
+        "Code/Set",
+        "Database"
+      ],
+      "example": "HTTP Request → Code → PostgreSQL",
+      "use_cases": [
+        "数据采集",
+        "数据清洗",
+        "数据存储"
+      ]
+    },
+    {
+      "name": "RAG Pattern",
+      "description": "AI 检索增强生成",
+      "nodes": [
+        "Trigger",
+        "Vector Store Retriever",
+        "AI Agent",
+        "Response"
+      ],
+      "example": "Chat Trigger → Vector Store → AI Agent → Respond",
+      "use_cases": [
+        "知识库问答",
+        "文档检索",
+        "智能助手"
+      ]
+    }
+  ]
+}

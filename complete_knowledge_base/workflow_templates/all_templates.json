@@ -1,0 +1,55 @@
+{
+  "last_updated": "2025-12-06T12:47:22.771656",
+  "categories": {
+    "AI_Automation": [
+      "ai_content_generator",
+      "ai_customer_support",
+      "ai_data_analyzer"
+    ],
+    "Data_Processing": [],
+    "Integration": [],
+    "Monitoring": [],
+    "Content_Creation": []
+  },
+  "templates": {
+    "ai_content_generator": {
+      "id": "ai_content_generator",
+      "name": "AI 内容生成器",
+      "description": "使用 AI 自动生成内容",
+      "category": "AI_Automation",
+      "nodes": [
+        "Webhook",
+        "OpenAI",
+        "Set",
+        "Respond to Webhook"
+      ],
+      "use_case": "自动生成博客文章、社交媒体内容等"
+    },
+    "ai_customer_support": {
+      "id": "ai_customer_support",
+      "name": "AI 客服助手",
+      "description": "智能客服自动回复",
+      "category": "AI_Automation",
+      "nodes": [
+        "Webhook",
+        "OpenAI",
+        "Vector Store",
+        "Respond to Webhook"
+      ],
+      "use_case": "自动回答客户问题"
+    },
+    "ai_data_analyzer": {
+      "id": "ai_data_analyzer",
+      "name": "AI 数据分析",
+      "description": "使用 AI 分析数据并生成报告",
+      "category": "AI_Automation",
+      "nodes": [
+        "Schedule",
+        "HTTP Request",
+        "OpenAI",
+        "Gmail"
+      ],
+      "use_case": "定期分析数据并发送报告"
+    }
+  }
+}

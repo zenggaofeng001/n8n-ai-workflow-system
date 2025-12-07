@@ -1,0 +1,94 @@
+{
+  "google_calendar_mcp": {
+    "name": "Google Calendar MCP 工作流",
+    "description": "Claude 通过 MCP 管理 Google Calendar",
+    "workflow": {
+      "nodes": [
+        {
+          "type": "MCP Server Trigger",
+          "name": "MCP Trigger",
+          "description": "接收来自 Claude 的请求"
+        },
+        {
+          "type": "Google Calendar",
+          "name": "Calendar Operations",
+          "description": "执行日历操作"
+        },
+        {
+          "type": "Respond to MCP",
+          "name": "Send Response",
+          "description": "返回结果给 Claude"
+        }
+      ],
+      "use_case": "AI 助手管理日程",
+      "benefits": [
+        "Claude 可以直接操作日历",
+        "自然语言创建事件",
+        "智能时间冲突检测"
+      ]
+    }
+  },
+  "workflow_builder_mcp": {
+    "name": "n8n 工作流构建器 MCP",
+    "description": "Claude 生成和修改 n8n 工作流",
+    "workflow": {
+      "nodes": [
+        {
+          "type": "MCP Server Trigger",
+          "name": "Workflow Builder Trigger",
+          "description": "接收工作流生成请求"
+        },
+        {
+          "type": "Code",
+          "name": "Generate Workflow JSON",
+          "description": "根据描述生成工作流 JSON"
+        },
+        {
+          "type": "HTTP Request",
+          "name": "Create Workflow",
+          "description": "调用 n8n API 创建工作流"
+        }
+      ],
+      "use_case": "AI 自动生成工作流",
+      "benefits": [
+        "Claude 理解需求生成工作流",
+        "自动配置节点参数",
+        "智能推荐节点连接"
+      ]
+    }
+  },
+  "data_analysis_mcp": {
+    "name": "数据分析 MCP 工作流",
+    "description": "Claude 分析数据并生成报告",
+    "workflow": {
+      "nodes": [
+        {
+          "type": "MCP Server Trigger",
+          "name": "Analysis Request",
+          "description": "接收分析请求"
+        },
+        {
+          "type": "Database",
+          "name": "Fetch Data",
+          "description": "获取数据"
+        },
+        {
+          "type": "Code",
+          "name": "Process Data",
+          "description": "数据处理和分析"
+        },
+        {
+          "type": "AI Agent",
+          "name": "Generate Insights",
+          "description": "AI 生成洞察"
+        }
+      ],
+      "use_case": "智能数据分析",
+      "benefits": [
+        "自然语言查询数据",
+        "AI 生成分析报告",
+        "自动可视化"
+      ]
+    }
+  }
+}

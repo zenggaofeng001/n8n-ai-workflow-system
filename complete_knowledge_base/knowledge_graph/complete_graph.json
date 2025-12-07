@@ -1,0 +1,525 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-12-06 13:50:37",
+  "statistics": {
+    "total_nodes": 543,
+    "community_nodes": 1897,
+    "workflow_patterns": 8,
+    "node_relationships": 14,
+    "best_practices": 6
+  },
+  "workflow_patterns": [
+    {
+      "id": "basic_automation",
+      "name": "基础自动化",
+      "pattern": [
+        "Trigger",
+        "Action"
+      ],
+      "examples": [
+        {
+          "nodes": [
+            "Schedule Trigger",
+            "HTTP Request"
+          ],
+          "description": "定时调用 API",
+          "use_case": "定期数据同步"
+        },
+        {
+          "nodes": [
+            "Webhook",
+            "Slack"
+          ],
+          "description": "Webhook 通知",
+          "use_case": "实时通知"
+        }
+      ]
+    },
+    {
+      "id": "data_processing",
+      "name": "数据处理流程",
+      "pattern": [
+        "Source",
+        "Transform",
+        "Destination"
+      ],
+      "examples": [
+        {
+          "nodes": [
+            "HTTP Request",
+            "Code",
+            "PostgreSQL"
+          ],
+          "description": "API 数据入库",
+          "use_case": "ETL 流程"
+        },
+        {
+          "nodes": [
+            "Google Sheets",
+            "Set",
+            "Airtable"
+          ],
+          "description": "数据迁移",
+          "use_case": "数据同步"
+        }
+      ]
+    },
+    {
+      "id": "ai_workflow",
+      "name": "AI 工作流",
+      "pattern": [
+        "Trigger",
+        "AI Processing",
+        "Output"
+      ],
+      "examples": [
+        {
+          "nodes": [
+            "Webhook",
+            "OpenAI",
+            "Respond to Webhook"
+          ],
+          "description": "AI API 服务",
+          "use_case": "AI 接口"
+        },
+        {
+          "nodes": [
+            "Chat Trigger",
+            "AI Agent",
+            "Chat"
+          ],
+          "description": "AI 聊天机器人",
+          "use_case": "智能客服"
+        }
+      ]
+    },
+    {
+      "id": "rag_pattern",
+      "name": "RAG 检索增强",
+      "pattern": [
+        "Trigger",
+        "Retrieval",
+        "Generation",
+        "Response"
+      ],
+      "examples": [
+        {
+          "nodes": [
+            "Chat Trigger",
+            "Vector Store Retriever",
+            "AI Agent",
+            "Chat"
+          ],
+          "description": "知识库问答",
+          "use_case": "文档助手"
+        }
+      ]
+    },
+    {
+      "id": "conditional_flow",
+      "name": "条件分支",
+      "pattern": [
+        "Trigger",
+        "Condition",
+        "Branch A",
+        "Branch B"
+      ],
+      "examples": [
+        {
+          "nodes": [
+            "Webhook",
+            "IF",
+            "Slack",
+            "Email"
+          ],
+          "description": "条件通知",
+          "use_case": "智能路由"
+        },
+        {
+          "nodes": [
+            "Schedule",
+            "HTTP Request",
+            "Switch",
+            "Multiple Actions"
+          ],
+          "description": "多路分发",
+          "use_case": "复杂逻辑"
+        }
+      ]
+    },
+    {
+      "id": "error_handling",
+      "name": "错误处理",
+      "pattern": [
+        "Main Flow",
+        "Error Trigger",
+        "Error Handler"
+      ],
+      "examples": [
+        {
+          "nodes": [
+            "Any Node",
+            "Error Trigger",
+            "Slack"
+          ],
+          "description": "错误通知",
+          "use_case": "监控告警"
+        }
+      ]
+    },
+    {
+      "id": "batch_processing",
+      "name": "批量处理",
+      "pattern": [
+        "Source",
+        "Split In Batches",
+        "Process",
+        "Aggregate"
+      ],
+      "examples": [
+        {
+          "nodes": [
+            "HTTP Request",
+            "Split In Batches",
+            "Code",
+            "Merge"
+          ],
+          "description": "大数据处理",
+          "use_case": "批量操作"
+        }
+      ]
+    },
+    {
+      "id": "multi_agent",
+      "name": "多 Agent 协作",
+      "pattern": [
+        "Trigger",
+        "Agent 1",
+        "Agent 2",
+        "Agent 3",
+        "Output"
+      ],
+      "examples": [
+        {
+          "nodes": [
+            "Manual Trigger",
+            "Research Agent",
+            "Analysis Agent",
+            "Summary Agent",
+            "Set"
+          ],
+          "description": "多 Agent 研究",
+          "use_case": "复杂任务分解"
+        }
+      ]
+    }
+  ],
+  "node_relationships": {
+    "scheduleTrigger": {
+      "often_followed_by": [
+        "httpRequest",
+        "code",
+        "postgres",
+        "mysql"
+      ],
+      "description": "定时触发后通常进行数据获取或处理"
+    },
+    "webhook": {
+      "often_followed_by": [
+        "code",
+        "set",
+        "if",
+        "respondToWebhook"
+      ],
+      "description": "Webhook 后通常进行数据处理和响应"
+    },
+    "manualTrigger": {
+      "often_followed_by": [
+        "httpRequest",
+        "code",
+        "set"
+      ],
+      "description": "手动触发用于测试和一次性任务"
+    },
+    "httpRequest": {
+      "often_followed_by": [
+        "code",
+        "set",
+        "if",
+        "postgres",
+        "slack"
+      ],
+      "often_preceded_by": [
+        "scheduleTrigger",
+        "webhook",
+        "manualTrigger"
+      ],
+      "description": "HTTP 请求后通常处理响应数据"
+    },
+    "code": {
+      "often_followed_by": [
+        "if",
+        "set",
+        "postgres",
+        "httpRequest"
+      ],
+      "often_preceded_by": [
+        "httpRequest",
+        "webhook",
+        "postgres"
+      ],
+      "description": "代码节点用于复杂数据转换"
+    },
+    "set": {
+      "often_followed_by": [
+        "if",
+        "httpRequest",
+        "postgres",
+        "slack"
+      ],
+      "often_preceded_by": [
+        "httpRequest",
+        "code",
+        "webhook"
+      ],
+      "description": "Set 节点用于数据格式化"
+    },
+    "if": {
+      "often_followed_by": [
+        "slack",
+        "email",
+        "httpRequest",
+        "set"
+      ],
+      "often_preceded_by": [
+        "code",
+        "set",
+        "httpRequest"
+      ],
+      "description": "IF 节点用于条件分支"
+    },
+    "openAi": {
+      "often_followed_by": [
+        "set",
+        "respondToWebhook",
+        "slack",
+        "postgres"
+      ],
+      "often_preceded_by": [
+        "webhook",
+        "code",
+        "set"
+      ],
+      "description": "OpenAI 节点用于 AI 处理"
+    },
+    "agent": {
+      "often_followed_by": [
+        "chat",
+        "respondToWebhook",
+        "set"
+      ],
+      "often_preceded_by": [
+        "chatTrigger",
+        "webhook"
+      ],
+      "description": "AI Agent 用于智能任务"
+    },
+    "postgres": {
+      "often_followed_by": [
+        "code",
+        "set",
+        "slack"
+      ],
+      "often_preceded_by": [
+        "code",
+        "set",
+        "httpRequest"
+      ],
+      "description": "PostgreSQL 用于数据存储和查询"
+    },
+    "mysql": {
+      "often_followed_by": [
+        "code",
+        "set",
+        "slack"
+      ],
+      "often_preceded_by": [
+        "code",
+        "set",
+        "httpRequest"
+      ],
+      "description": "MySQL 用于数据存储和查询"
+    },
+    "slack": {
+      "often_preceded_by": [
+        "if",
+        "code",
+        "set",
+        "httpRequest"
+      ],
+      "description": "Slack 通常作为通知输出"
+    },
+    "email": {
+      "often_preceded_by": [
+        "if",
+        "code",
+        "set"
+      ],
+      "description": "Email 通常作为通知输出"
+    },
+    "respondToWebhook": {
+      "often_preceded_by": [
+        "code",
+        "set",
+        "openAi",
+        "agent"
+      ],
+      "description": "Webhook 响应节点"
+    }
+  },
+  "best_practices": [
+    {
+      "category": "workflow_design",
+      "title": "使用错误处理",
+      "description": "为关键节点添加 Error Trigger",
+      "example": {
+        "nodes": [
+          "Main Workflow",
+          "Error Trigger",
+          "Slack Notification"
+        ],
+        "benefit": "及时发现和处理错误"
+      }
+    },
+    {
+      "category": "workflow_design",
+      "title": "模块化设计",
+      "description": "将复杂工作流拆分为子工作流",
+      "example": {
+        "nodes": [
+          "Main Workflow",
+          "Execute Workflow",
+          "Sub Workflow"
+        ],
+        "benefit": "提高可维护性和复用性"
+      }
+    },
+    {
+      "category": "performance",
+      "title": "批量处理",
+      "description": "使用 Split In Batches 处理大量数据",
+      "example": {
+        "nodes": [
+          "Data Source",
+          "Split In Batches",
+          "Process",
+          "Merge"
+        ],
+        "benefit": "避免内存溢出，提高性能"
+      }
+    },
+    {
+      "category": "ai_usage",
+      "title": "RAG 模式",
+      "description": "使用向量存储增强 AI 回答",
+      "example": {
+        "nodes": [
+          "Chat Trigger",
+          "Vector Store",
+          "AI Agent",
+          "Response"
+        ],
+        "benefit": "提供准确的上下文信息"
+      }
+    },
+    {
+      "category": "data_processing",
+      "title": "数据验证",
+      "description": "在处理前验证数据格式",
+      "example": {
+        "nodes": [
+          "Webhook",
+          "IF (validate)",
+          "Process",
+          "Error Response"
+        ],
+        "benefit": "避免无效数据导致错误"
+      }
+    },
+    {
+      "category": "security",
+      "title": "使用凭证",
+      "description": "不要硬编码 API 密钥",
+      "example": {
+        "nodes": [
+          "HTTP Request with Credentials"
+        ],
+        "benefit": "保护敏感信息"
+      }
+    }
+  ],
+  "compatibility": {
+    "input_output_types": {
+      "triggers": {
+        "inputs": [],
+        "outputs": [
+          "any"
+        ]
+      },
+      "data_processing": {
+        "inputs": [
+          "any"
+        ],
+        "outputs": [
+          "any"
+        ]
+      },
+      "ai_nodes": {
+        "inputs": [
+          "text",
+          "json"
+        ],
+        "outputs": [
+          "text",
+          "json",
+          "structured"
+        ]
+      },
+      "databases": {
+        "inputs": [
+          "json",
+          "structured"
+        ],
+        "outputs": [
+          "json",
+          "array"
+        ]
+      },
+      "http": {
+        "inputs": [
+          "any"
+        ],
+        "outputs": [
+          "json",
+          "binary",
+          "text"
+        ]
+      },
+      "communication": {
+        "inputs": [
+          "text",
+          "json"
+        ],
+        "outputs": [
+          "status",
+          "json"
+        ]
+      }
+    },
+    "connection_rules": {
+      "triggers_must_be_first": true,
+      "respond_nodes_must_be_last": true,
+      "error_trigger_is_special": true
+    }
+  }
+}

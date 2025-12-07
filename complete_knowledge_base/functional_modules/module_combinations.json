@@ -1,0 +1,55 @@
+{
+  "last_updated": "2025-12-06 13:59:21",
+  "total_combinations": 5,
+  "combinations": [
+    {
+      "name": "智能新闻系统",
+      "modules": [
+        "rss_news_processing",
+        "notion_sync",
+        "feishu_notification"
+      ],
+      "description": "RSS 新闻 → AI 处理 → Notion 存储 → 飞书通知",
+      "use_case": "自动化新闻聚合和分发"
+    },
+    {
+      "name": "AI 内容创作流水线",
+      "modules": [
+        "ai_chat",
+        "text_to_image",
+        "notion_sync"
+      ],
+      "description": "AI 生成文本 → 生成配图 → 保存到 Notion",
+      "use_case": "自动化内容创作"
+    },
+    {
+      "name": "数据分析报告",
+      "modules": [
+        "data_etl",
+        "ai_chat",
+        "email_automation"
+      ],
+      "description": "数据采集 → AI 分析 → 邮件发送报告",
+      "use_case": "自动化数据报告"
+    },
+    {
+      "name": "智能客服系统",
+      "modules": [
+        "rag_qa",
+        "feishu_notification"
+      ],
+      "description": "RAG 问答 → 飞书通知人工",
+      "use_case": "智能客服 + 人工协作"
+    },
+    {
+      "name": "视频创作工作流",
+      "modules": [
+        "text_to_image",
+        "image_to_video",
+        "notion_sync"
+      ],
+      "description": "文本 → 图片 → 视频 → 归档",
+      "use_case": "自动化视频创作"
+    }
+  ]
+}

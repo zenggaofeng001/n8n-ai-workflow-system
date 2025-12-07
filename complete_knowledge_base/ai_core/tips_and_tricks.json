@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-12-06T14:10:05.624443",
+  "categories": {
+    "prompt_tips": {
+      "title": "提示词优化技巧",
+      "tips": [
+        {
+          "tip": "使用具体的数字和指标",
+          "bad": "写一篇短文",
+          "good": "写一篇 500 字的文章，包含 3 个要点"
+        },
+        {
+          "tip": "提供输出格式示例",
+          "bad": "提取信息",
+          "good": "提取信息并按以下格式输出：\n姓名：\n邮箱：\n电话："
+        },
+        {
+          "tip": "使用分隔符区分不同部分",
+          "example": "###指令###\n总结以下文本\n\n###文本###\n{{ $json.text }}\n\n###要求###\n- 不超过 100 字\n- 突出关键点"
+        },
+        {
+          "tip": "让 AI 先思考再回答",
+          "example": "在回答之前，请先分析问题的关键点，然后给出答案"
+        },
+        {
+          "tip": "使用约束条件",
+          "example": "生成产品描述，必须：\n- 包含 3 个核心功能\n- 不超过 200 字\n- 使用专业但易懂的语言\n- 避免使用夸张词汇"
+        }
+      ]
+    },
+    "mcp_tips": {
+      "title": "MCP 使用技巧",
+      "tips": [
+        {
+          "tip": "工具描述要详细",
+          "bad": "查询数据",
+          "good": "从 PostgreSQL 数据库查询数据，支持条件筛选、排序和分页。返回 JSON 格式的结果数组。"
+        },
+        {
+          "tip": "参数要有清晰的类型和说明",
+          "example": {
+            "parameter": "date_range",
+            "type": "object",
+            "description": "日期范围，格式：{\"start\": \"2024-01-01\", \"end\": \"2024-12-31\"}",
+            "required": false,
+            "default": "最近 30 天"
+          }
+        },
+        {
+          "tip": "提供工具使用示例",
+          "example": "工具：search_products\n示例调用：\n{\n    \"keyword\": \"laptop\",\n    \"category\": \"electronics\",\n    \"price_range\": {\"min\": 500, \"max\": 2000},\n    \"sort\": \"price_asc\"\n}"
+        },
+        {
+          "tip": "实现幂等性",
+          "description": "相同的输入应该产生相同的输出，避免副作用"
+        },
+        {
+          "tip": "添加日志和监控",
+          "example": "\nconsole.log(`Tool called: ${toolName}`);\nconsole.log(`Parameters: ${JSON.stringify(params)}`);\nconsole.log(`Result: ${JSON.stringify(result)}`);\n"
+        }
+      ]
+    }
+  }
+}

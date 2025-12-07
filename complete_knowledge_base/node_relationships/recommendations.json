@@ -1,0 +1,3264 @@
+{
+  "last_updated": "2025-12-06 13:49:06",
+  "total_nodes": 543,
+  "recommendations": {
+    "actionNetwork": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "activeCampaign": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "activeCampaignTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "acuitySchedulingTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "adalo": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "affinity": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "affinityTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "agileCrm": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "airtable": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "airtableTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "airtop": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "aiTransform": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "amqp": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "amqpTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "apiTemplateIo": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "asana": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "asanaTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "automizy": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "autopilot": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "autopilotTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsLambda": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsSns": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsSnsTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsCertificateManager": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsCognito": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsComprehend": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsDynamoDb": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsElb": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsIam": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsRekognition": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsS3": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsSes": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsSqs": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsTextract": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "awsTranscribe": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "bambooHr": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "bannerbear": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "baserow": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "beeminder": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "bitbucketTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "bitly": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "bitwarden": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "box": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "boxTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "Brandfetch": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "bubble": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "calTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "calendlyTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "chargebee": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "chargebeeTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "circleCi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "ciscoWebex": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "ciscoWebexTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "cloudflare": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "clearbit": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "clickUp": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "clickUpTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "clockify": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "clockifyTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "cockpit": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "coda": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "code": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "coinGecko": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "compareDatasets": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "compression": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "contentful": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "convertKit": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "convertKitTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "copper": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "copperTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "cortex": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "crateDb": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "cron": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "crowdDev": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "crowdDevTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "crypto": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "customerIo": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "customerIoTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "dataTable": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "dateTime": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "debugHelper": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "deepL": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "demio": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "dhl": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "discord": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "discourse": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "disqus": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "drift": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "dropbox": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "dropcontact": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "editImage": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "e2eTest": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "egoi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "elasticsearch": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "elasticSecurity": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "emailReadImap": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "emailSend": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "emelia": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "emeliaTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "erpNext": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "errorTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "evaluationTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "evaluation": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "eventbriteTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "executeCommand": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "executeWorkflow": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "executeWorkflowTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "executionData": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "facebookGraphApi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "facebookTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "facebookLeadAdsTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "figmaTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "filemaker": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "readWriteFile": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "convertToFile": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "extractFromFile": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "filter": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "flow": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "flowTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "form": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "formTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "formIoTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "formstackTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "freshdesk": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "freshservice": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "freshworksCrm": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "ftp": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "function": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "functionItem": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "getResponse": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "getResponseTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "ghost": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "git": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "github": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "githubTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "gitlab": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "gitlabTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "gong": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleAds": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleAnalytics": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleBigQuery": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleBooks": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleCalendar": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleCalendarTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleChat": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleCloudNaturalLanguage": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleCloudStorage": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleContacts": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleDocs": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleDrive": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleDriveTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleFirebaseCloudFirestore": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleFirebaseRealtimeDatabase": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "gmail": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "gmailTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "gSuiteAdmin": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleBusinessProfile": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleBusinessProfileTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googlePerspective": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleSheets": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleSheetsTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleSlides": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleTasks": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleTranslate": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "youTube": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "gotify": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "goToWebinar": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "grafana": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "graphql": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "grist": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "gumroadTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "hackerNews": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "haloPSA": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "harvest": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "helpScout": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "helpScoutTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "highLevel": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "homeAssistant": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "htmlExtract": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "html": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "httpRequest": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "hubspot": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "hubspotTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "humanticAi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "hunter": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "iCal": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "if": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "intercom": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "interval": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "invoiceNinja": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "invoiceNinjaTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "itemLists": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "iterable": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "jenkins": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "jinaAi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "jira": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "jiraTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "jotFormTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "jwt": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "kafka": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "kafkaTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "keap": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "keapTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "kitemaker": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "koBoToolbox": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "koBoToolboxTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "ldap": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lemlist": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lemlistTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "line": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "linear": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "linearTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lingvaNex": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "linkedIn": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "localFileTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "loneScaleTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "loneScale": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "magento2": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mailcheck": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mailchimp": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mailchimpTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mailerLite": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mailerLiteTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mailgun": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mailjet": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mailjetTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mandrill": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "manualTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "markdown": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "marketstack": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "matrix": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mattermost": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mautic": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mauticTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "medium": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "merge": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "messageBird": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "metabase": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "azureCosmosDb": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "microsoftDynamicsCrm": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "microsoftEntra": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "microsoftExcel": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "microsoftGraphSecurity": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "microsoftOneDrive": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "microsoftOneDriveTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "microsoftOutlook": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "microsoftOutlookTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "microsoftSharePoint": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "microsoftSql": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "azureStorage": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "microsoftTeams": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "microsoftTeamsTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "microsoftToDo": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mindee": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "misp": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mistralAi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mocean": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mondayCom": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mongoDb": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "monicaCrm": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "moveBinaryData": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mqtt": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mqttTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "msg91": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mySql": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "n8n": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "n8nTrainingCustomerDatastore": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "n8nTrainingCustomerMessenger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "n8nTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "nasa": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "netlify": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "netlifyTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "nextCloud": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "nocoDb": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "sendInBlue": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "sendInBlueTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "stickyNote": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "noOp": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "onfleet": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "onfleetTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "citrixAdc": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "notion": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "notionTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "npm": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "odoo": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "okta": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "oneSimpleApi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "openAi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "openThesaurus": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "openWeatherMap": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "oracleDatabase": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "orbit": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "oura": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "paddle": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "pagerDuty": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "payPal": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "payPalTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "peekalink": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "perplexity": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "phantombuster": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "philipsHue": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "pipedrive": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "pipedriveTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "plivo": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "postBin": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "postgres": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "postgresTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "postHog": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "postmarkTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "profitWell": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "pushbullet": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "pushcut": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "pushcutTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "pushover": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "questDb": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "quickbase": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "quickbooks": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "quickChart": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "rabbitmq": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "rabbitmqTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "raindrop": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "readBinaryFile": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "readBinaryFiles": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "readPDF": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "reddit": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "redis": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "redisTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "renameKeys": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "respondToWebhook": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "rocketchat": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "rssFeedRead": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "rssFeedReadTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "rundeck": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "s3": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "salesforce": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "salesforceTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "salesmate": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "scheduleTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "seaTable": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "seaTableTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "securityScorecard": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "segment": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "sendGrid": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "sendy": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "sentryIo": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "serviceNow": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "set": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "shopify": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "shopifyTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "signl4": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "simulate": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "simulateTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "slack": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "slackTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "sms77": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "snowflake": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "splitInBatches": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "splunk": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "spontit": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "spotify": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "spreadsheetFile": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "sseTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "ssh": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "stackby": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "start": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "stopAndError": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "storyblok": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "strapi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "strava": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "stravaTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "stripe": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "stripeTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "supabase": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "surveyMonkeyTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "switch": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "syncroMsp": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "taiga": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "taigaTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "tapfiliate": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "telegram": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "telegramTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "theHiveProject": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "theHiveProjectTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "theHive": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "theHiveTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "timescaleDb": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "todoist": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "togglTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "totp": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "travisCi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "trello": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "trelloTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "twake": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "twilio": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "twilioTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "twist": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "twitter": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "typeformTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "unleashedSoftware": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "uplead": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "uproc": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "uptimeRobot": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "urlScanIo": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vero": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "venafiTlsProtectCloud": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "venafiTlsProtectCloudTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "venafiTlsProtectDatacenter": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vonage": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "wait": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "webflow": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "webflowTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "webhook": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "wekan": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "whatsAppTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "whatsApp": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "wise": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "wiseTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "wooCommerce": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "wooCommerceTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "wordpress": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "workableTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "workflowTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "writeBinaryFile": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "wufooTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "xero": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "xml": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "yourls": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "zammad": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "zendesk": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "zendeskTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "zohoCrm": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "zoom": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "zulip": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "aggregate": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "limit": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "removeDuplicates": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "splitOut": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "sort": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "summarize": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "anthropic": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "googleGemini": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "ollama": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "agent": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "agentTool": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "openAiAssistant": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "chainSummarization": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "chainLlm": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "chainRetrievalQa": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "sentimentAnalysis": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "informationExtractor": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "textClassifier": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "documentDefaultDataLoader": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "documentBinaryInputLoader": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "documentGithubLoader": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "documentJsonInputLoader": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "embeddingsCohere": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "embeddingsAwsBedrock": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "embeddingsAzureOpenAi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "embeddingsGoogleGemini": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "embeddingsGoogleVertex": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "embeddingsHuggingFaceInference": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "embeddingsMistralCloud": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "embeddingsOpenAi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "embeddingsLemonade": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "embeddingsOllama": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatAnthropic": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatAzureOpenAi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatAwsBedrock": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatCohere": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatDeepSeek": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatGoogleGemini": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatGoogleVertex": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatGroq": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatMistralCloud": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatLemonade": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatOllama": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatOpenRouter": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatVercelAiGateway": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatXAiGrok": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmChatOpenAi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmOpenAi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmCohere": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmLemonade": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmOllama": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "lmOpenHuggingFaceInference": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mcpClient": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mcpClientTool": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "mcpTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "memoryBufferWindow": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "memoryMotorhead": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "memoryPostgresChat": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "memoryMongoDbChat": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "memoryRedisChat": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "memoryManager": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "memoryChatRetriever": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "memoryXata": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "memoryZep": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "outputParserAutofixing": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "outputParserItemList": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "outputParserStructured": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "rerankerCohere": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "retrieverContextualCompression": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "retrieverVectorStore": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "retrieverMultiQuery": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "retrieverWorkflow": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "textSplitterCharacterTextSplitter": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "textSplitterRecursiveCharacterTextSplitter": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "textSplitterTokenSplitter": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "toolCalculator": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "toolCode": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "toolHttpRequest": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "toolSearXng": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "toolSerpApi": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "toolThink": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "toolVectorStore": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "toolWikipedia": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "toolWolframAlpha": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "toolWorkflow": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "manualChatTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "chatTrigger": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "chat": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreAzureAISearch": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreInMemory": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreInMemoryInsert": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreInMemoryLoad": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreMilvus": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreMongoDBAtlas": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStorePGVector": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStorePinecone": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStorePineconeInsert": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStorePineconeLoad": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreRedis": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreQdrant": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreSupabase": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreSupabaseInsert": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreSupabaseLoad": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreWeaviate": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreZep": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreZepInsert": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "vectorStoreZepLoad": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "toolExecutor": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "modelSelector": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    },
+    "guardrails": {
+      "often_followed_by": [],
+      "often_preceded_by": [],
+      "alternative_nodes": [],
+      "common_patterns": []
+    }
+  }
+}

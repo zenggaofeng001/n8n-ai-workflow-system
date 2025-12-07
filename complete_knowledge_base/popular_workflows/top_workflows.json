@@ -1,0 +1,41 @@
+[
+  {
+    "rank": 1,
+    "name": "Creating an API endpoint",
+    "views": 100000,
+    "uses": 15000,
+    "description": "创建自定义 API 端点",
+    "why_popular": "最基础和常用的功能",
+    "key_features": [
+      "使用 Webhook 接收请求",
+      "处理和验证数据",
+      "返回 JSON 响应"
+    ]
+  },
+  {
+    "rank": 2,
+    "name": "AI agent chat",
+    "views": 80000,
+    "uses": 10000,
+    "description": "AI 聊天机器人",
+    "why_popular": "AI 功能最受欢迎",
+    "key_features": [
+      "使用 LangChain Agent",
+      "记忆管理",
+      "工具集成"
+    ]
+  },
+  {
+    "rank": 3,
+    "name": "Scrape and summarize webpages with AI",
+    "views": 60000,
+    "uses": 8000,
+    "description": "网页抓取和 AI 摘要",
+    "why_popular": "实用的内容处理",
+    "key_features": [
+      "HTTP 请求",
+      "HTML 解析",
+      "AI 摘要生成"
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2025-12-07 16:29:52",
+  "summary": {
+    "total": 5,
+    "passed": 4,
+    "failed": 1,
+    "warned": 0,
+    "skipped": 0,
+    "success_rate": 80.0
+  },
+  "results": [
+    {
+      "test": "n8n 主页访问",
+      "status": "PASS",
+      "details": "HTTP 200",
+      "timestamp": 1765096183.8241136
+    },
+    {
+      "test": "n8n API 连接",
+      "status": "PASS",
+      "details": "找到 0 个工作流",
+      "timestamp": 1765096183.8283749
+    },
+    {
+      "test": "AI 后端连接",
+      "status": "FAIL",
+      "details": "HTTPConnectionPool(host='localhost', port=8020): Max retries exceeded with url: /health (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001987E3B20F0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))",
+      "timestamp": 1765096187.9438972
+    },
+    {
+      "test": "浏览器脚本文件",
+      "status": "PASS",
+      "details": "文件存在: n8n-ai-integration.user.js",
+      "timestamp": 1765096192.866672
+    },
+    {
+      "test": "浏览器脚本功能",
+      "status": "PASS",
+      "details": "所有功能完整",
+      "timestamp": 1765096192.866672
+    }
+  ],
+  "created_workflows": 0
+}

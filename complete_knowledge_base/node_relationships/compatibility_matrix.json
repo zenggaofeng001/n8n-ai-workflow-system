@@ -1,0 +1,49 @@
+{
+  "triggers": {
+    "compatible_with": [
+      "all"
+    ],
+    "description": "触发器可以连接任何节点"
+  },
+  "ai_nodes": {
+    "compatible_with": [
+      "data_processing",
+      "output"
+    ],
+    "common_inputs": [
+      "text",
+      "json"
+    ],
+    "common_outputs": [
+      "text",
+      "json",
+      "structured_data"
+    ]
+  },
+  "data_processing": {
+    "compatible_with": [
+      "all"
+    ],
+    "description": "数据处理节点可以连接任何节点"
+  },
+  "databases": {
+    "input_types": [
+      "json",
+      "structured_data"
+    ],
+    "output_types": [
+      "json",
+      "array"
+    ]
+  },
+  "http_nodes": {
+    "input_types": [
+      "any"
+    ],
+    "output_types": [
+      "json",
+      "binary",
+      "text"
+    ]
+  }
+}

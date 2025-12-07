@@ -1,0 +1,77 @@
+{
+  "customer_support": {
+    "title": "客户支持自动化",
+    "description": "自动化客户支持流程",
+    "scenarios": [
+      {
+        "name": "自动回复常见问题",
+        "nodes": [
+          "Webhook",
+          "AI Agent",
+          "Slack"
+        ],
+        "benefit": "减少 70% 的重复性工作"
+      },
+      {
+        "name": "工单自动分类",
+        "nodes": [
+          "Email Trigger",
+          "AI Classifier",
+          "Jira"
+        ],
+        "benefit": "提高 50% 的处理效率"
+      }
+    ]
+  },
+  "marketing_automation": {
+    "title": "营销自动化",
+    "description": "自动化营销活动",
+    "scenarios": [
+      {
+        "name": "社交媒体发布",
+        "nodes": [
+          "Schedule",
+          "AI Content Generator",
+          "Twitter",
+          "LinkedIn"
+        ],
+        "benefit": "节省 80% 的发布时间"
+      },
+      {
+        "name": "邮件营销",
+        "nodes": [
+          "Database",
+          "Personalization",
+          "Email"
+        ],
+        "benefit": "提高 40% 的打开率"
+      }
+    ]
+  },
+  "data_processing": {
+    "title": "数据处理",
+    "description": "自动化数据处理流程",
+    "scenarios": [
+      {
+        "name": "数据同步",
+        "nodes": [
+          "Schedule",
+          "Database A",
+          "Transform",
+          "Database B"
+        ],
+        "benefit": "实时数据同步"
+      },
+      {
+        "name": "报告生成",
+        "nodes": [
+          "Schedule",
+          "Query",
+          "AI Analysis",
+          "Email"
+        ],
+        "benefit": "自动生成每日报告"
+      }
+    ]
+  }
+}

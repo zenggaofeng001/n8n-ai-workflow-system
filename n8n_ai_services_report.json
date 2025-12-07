@@ -1,0 +1,14 @@
+{
+  "services": {
+    "n8n": true,
+    "workflow_browser": true,
+    "import_service": true,
+    "gemini_agent": true
+  },
+  "gemini_agent": {
+    "features": true,
+    "call": false
+  },
+  "import_service": true,
+  "all_ok": false
+}

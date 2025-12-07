@@ -1,0 +1,136 @@
+{
+  "categories": {
+    "ai_generation": {
+      "name": "AI 生成",
+      "modules": [
+        "text_to_image"
+      ]
+    },
+    "data_processing": {
+      "name": "数据处理",
+      "modules": []
+    },
+    "integration": {
+      "name": "集成服务",
+      "modules": [
+        "notion_sync"
+      ]
+    },
+    "automation": {
+      "name": "自动化",
+      "modules": [
+        "rss_news_processing"
+      ]
+    },
+    "communication": {
+      "name": "通信",
+      "modules": []
+    }
+  },
+  "modules": {
+    "rss_news_processing": {
+      "id": "rss_news_processing",
+      "name": "RSS 新闻处理模块",
+      "description": "RSS 新闻获取 + 分割 + AI 翻译整理",
+      "nodes": [
+        {
+          "type": "n8n-nodes-base.rssFeedRead",
+          "name": "RSS Feed"
+        },
+        {
+          "type": "n8n-nodes-base.splitInBatches",
+          "name": "Split"
+        },
+        {
+          "type": "n8n-nodes-base.openAi",
+          "name": "AI Translate"
+        },
+        {
+          "type": "n8n-nodes-base.set",
+          "name": "Format Output"
+        }
+      ],
+      "inputs": [
+        "RSS Feed URL"
+      ],
+      "outputs": [
+        "新闻标题",
+        "摘要",
+        "翻译内容"
+      ],
+      "use_cases": [
+        "新闻聚合",
+        "内容翻译",
+        "信息提取"
+      ],
+      "source_workflow": "RSS 新闻处理"
+    },
+    "text_to_image": {
+      "id": "text_to_image",
+      "name": "文生图模块",
+      "description": "文本描述生成图片",
+      "nodes": [
+        {
+          "type": "n8n-nodes-base.webhook",
+          "name": "Webhook"
+        },
+        {
+          "type": "n8n-nodes-base.openAi",
+          "name": "Generate Image"
+        },
+        {
+          "type": "n8n-nodes-base.respondToWebhook",
+          "name": "Response"
+        }
+      ],
+      "inputs": [
+        "文本描述"
+      ],
+      "outputs": [
+        "图片 URL",
+        "图片数据"
+      ],
+      "use_cases": [
+        "AI 绘画",
+        "内容创作",
+        "自动配图"
+      ],
+      "source_workflow": "AI 图片生成"
+    },
+    "notion_sync": {
+      "id": "notion_sync",
+      "name": "Notion 同步模块",
+      "description": "数据同步到 Notion",
+      "nodes": [
+        {
+          "type": "n8n-nodes-base.scheduleTrigger",
+          "name": "Schedule"
+        },
+        {
+          "type": "n8n-nodes-base.httpRequest",
+          "name": "Get Data"
+        },
+        {
+          "type": "n8n-nodes-base.code",
+          "name": "Transform"
+        },
+        {
+          "type": "n8n-nodes-base.notion",
+          "name": "Update Notion"
+        }
+      ],
+      "inputs": [
+        "数据源"
+      ],
+      "outputs": [
+        "Notion 页面/数据库"
+      ],
+      "use_cases": [
+        "数据管理",
+        "知识库",
+        "项目管理"
+      ],
+      "source_workflow": "Notion 数据同步"
+    }
+  }
+}

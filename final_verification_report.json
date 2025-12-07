@@ -1,0 +1,20 @@
+{
+  "timestamp": 1765005034.4912593,
+  "total_workflows": 1,
+  "passed": 1,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Document to Chat RAG Pipeline",
+      "file": "workflows_fixed\\Document to Chat RAG Pipeline_fixed.json",
+      "total_nodes": 12,
+      "valid_nodes": 12,
+      "invalid_nodes": [],
+      "has_trigger": true,
+      "all_connected": true,
+      "issues": [],
+      "warnings": [],
+      "status": "pass"
+    }
+  ]
+}

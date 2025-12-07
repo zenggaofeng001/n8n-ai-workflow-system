@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: n8n-setup-n8n-1
+    restart: unless-stopped
+    ports:
+      - "5679:5678"
+    environment:
+      # 启用 AI 和 LangChain 功能 (这是我们这次升级的唯一目的)
+      - N8N_AI_ENABLED=true
+      - N8N_LANGCHAIN_ENABLED=true
+      - N8N_COMMUNITY_PACKAGES_ENABLED=true
+
+      # 保持原有的基础配置
+      - N8N_PORT=5678
+      - N8N_PROTOCOL=http
+      - N8N_HOST=0.0.0.0
+      - WEBHOOK_URL=http://localhost:5679/
+
+      # 权限和安全设置
+      - N8N_SECURE_COOKIE=false
+      - N8N_SKIP_SETUP=true
+      - NODE_FUNCTION_ALLOW_BUILTIN=*
+      - NODE_FUNCTION_ALLOW_EXTERNAL=*
+    volumes:
+      # 关键：挂载您原来的数据目录，确保登录信息和节点都在
+      - "G:/文章创作/工作流/n8n-setup/n8n_data:/home/node/.n8n"
+    networks:
+      - ai-platform-network
+
+networks:
+  ai-platform-network:
+    external: true
+    name: ai-platform-network

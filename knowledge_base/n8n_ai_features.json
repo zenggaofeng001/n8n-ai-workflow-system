@@ -1,0 +1,215 @@
+{
+  "n8n_ai_capabilities": {
+    "version": "1.19.4+",
+    "last_updated": "2025-12-06",
+    "features": {
+      "langchain_integration": {
+        "description": "n8n 提供完整的 LangChain 节点集成",
+        "components": [
+          "AI Agent",
+          "Basic LLM Chain",
+          "Chat Models",
+          "Tools",
+          "Memory",
+          "Vector Databases",
+          "Output Parsers"
+        ],
+        "key_features": [
+          "可配置的 Agent 类型",
+          "自定义工具集成",
+          "多种 LLM 支持",
+          "向量数据库集成",
+          "记忆管理"
+        ]
+      },
+      "mcp_integration": {
+        "description": "Model Context Protocol 集成",
+        "nodes": {
+          "mcp_client_tool": {
+            "name": "MCP Client Tool",
+            "description": "连接外部 MCP 服务器，使用其提供的工具",
+            "authentication": ["Bearer", "Header Auth", "OAuth2", "None"],
+            "parameters": {
+              "sse_endpoint": "MCP 服务器的 SSE 端点",
+              "tools_to_include": ["All", "Selected", "All Except"]
+            },
+            "use_cases": [
+              "调用外部 AI 工具",
+              "集成第三方服务",
+              "扩展 AI Agent 能力"
+            ]
+          },
+          "mcp_server_trigger": {
+            "name": "MCP Server Trigger",
+            "description": "将 n8n 工具暴露给外部 AI Agent",
+            "use_cases": [
+              "提供 n8n 工作流作为工具",
+              "让外部 AI 调用 n8n 功能"
+            ]
+          }
+        }
+      },
+      "ai_agent": {
+        "description": "自主 AI 代理系统",
+        "capabilities": [
+          "接收数据并做出理性决策",
+          "使用外部工具和 API",
+          "理解工具能力",
+          "根据任务选择合适工具"
+        ],
+        "agent_type": "Tools Agent (推荐)",
+        "requirements": "必须连接至少一个工具子节点",
+        "common_tools": [
+          "HTTP Request Tool",
+          "Code Tool",
+          "Calculator Tool",
+          "MCP Client Tool",
+          "Custom Workflow Tool"
+        ]
+      },
+      "basic_llm_chain": {
+        "description": "基础 LLM 链节点",
+        "prompt_modes": [
+          "Take from previous node automatically",
+          "Define below"
+        ],
+        "chat_messages": {
+          "ai": "设置期望的响应示例",
+          "system": "系统提示词，定义行为和语气",
+          "user": "用户输入示例"
+        },
+        "output_parsers": [
+          "Auto-fixing Output Parser",
+          "Item List Output Parser",
+          "Structured Output Parser"
+        ]
+      },
+      "vector_databases": {
+        "description": "向量数据库支持",
+        "supported_databases": [
+          "Pinecone",
+          "Qdrant",
+          "Weaviate",
+          "Chroma",
+          "Supabase"
+        ],
+        "use_cases": [
+          "语义搜索",
+          "文档检索",
+          "RAG (检索增强生成)",
+          "相似度匹配"
+        ]
+      },
+      "memory_systems": {
+        "description": "AI 记忆管理",
+        "types": [
+          "Buffer Memory",
+          "Window Memory",
+          "Summary Memory",
+          "Vector Store Memory"
+        ],
+        "use_cases": [
+          "对话历史",
+          "上下文保持",
+          "长期记忆"
+        ]
+      }
+    },
+    "workflow_patterns": {
+      "ai_chat": {
+        "name": "AI 聊天机器人",
+        "nodes": ["Chat Trigger", "AI Agent", "Chat Model", "Memory"],
+        "description": "构建对话式 AI 助手"
+      },
+      "document_qa": {
+        "name": "文档问答",
+        "nodes": ["Webhook", "Vector Store", "AI Agent", "Retriever"],
+        "description": "基于文档的智能问答系统"
+      },
+      "web_scraping_ai": {
+        "name": "AI 网页抓取",
+        "nodes": ["HTTP Request", "Code", "AI Agent", "Set"],
+        "description": "使用 AI 智能抓取和分析网页"
+      },
+      "workflow_automation": {
+        "name": "工作流自动化",
+        "nodes": ["Schedule", "AI Agent", "Tools", "Notification"],
+        "description": "AI 驱动的自动化任务"
+      }
+    },
+    "best_practices": [
+      "使用 Tools Agent 作为默认 Agent 类型",
+      "为 AI Agent 连接必要的工具",
+      "使用 System Message 定义 AI 行为",
+      "实现错误处理和回退机制",
+      "使用 Memory 保持对话上下文",
+      "合理使用 Vector Database 进行检索",
+      "测试和验证 AI 输出",
+      "设置合理的超时和重试"
+    ],
+    "common_use_cases": [
+      {
+        "name": "客户支持聊天机器人",
+        "description": "自动回答客户问题",
+        "required_nodes": ["Chat Trigger", "AI Agent", "Knowledge Base"]
+      },
+      {
+        "name": "内容生成",
+        "description": "自动生成文章、邮件等内容",
+        "required_nodes": ["Webhook", "LLM Chain", "Output Parser"]
+      },
+      {
+        "name": "数据分析助手",
+        "description": "分析数据并提供洞察",
+        "required_nodes": ["Database", "AI Agent", "Code Tool"]
+      },
+      {
+        "name": "工作流推荐",
+        "description": "根据需求推荐工作流",
+        "required_nodes": ["Vector Store", "AI Agent", "Retriever"]
+      }
+    ],
+    "integration_examples": [
+      {
+        "name": "Google Calendar + AI",
+        "description": "AI 管理日程安排",
+        "mcp_server": "google-calendar-mcp"
+      },
+      {
+        "name": "Gmail + AI",
+        "description": "AI 处理邮件",
+        "mcp_server": "gmail-mcp"
+      },
+      {
+        "name": "Custom Functions + AI",
+        "description": "AI 调用自定义函数",
+        "mcp_server": "custom-functions-mcp"
+      }
+    ]
+  },
+  "node_documentation_structure": {
+    "core_sections": [
+      "Node Parameters",
+      "Templates and Examples",
+      "Related Resources",
+      "Common Issues"
+    ],
+    "parameter_types": [
+      "string",
+      "number",
+      "boolean",
+      "options",
+      "fixedCollection",
+      "collection",
+      "json",
+      "code"
+    ]
+  },
+  "learning_resources": {
+    "official_docs": "https://docs.n8n.io/advanced-ai/",
+    "blog": "https://n8n.io/blog/",
+    "templates": "https://n8n.io/workflows/",
+    "community": "https://community.n8n.io/",
+    "github": "https://github.com/n8n-io/n8n"
+  }
+}

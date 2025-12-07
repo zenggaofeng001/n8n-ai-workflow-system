@@ -1,0 +1,207 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-12-06T14:10:05.623910",
+  "sections": {
+    "basics": {
+      "title": "MCP (Model Context Protocol) 基础",
+      "concepts": [
+        {
+          "name": "什么是 MCP",
+          "description": "Model Context Protocol 是一个标准化协议，让 AI 模型能够安全地访问外部工具和数据源",
+          "benefits": [
+            "统一的工具调用接口",
+            "安全的权限控制",
+            "可扩展的工具生态",
+            "跨平台兼容"
+          ]
+        },
+        {
+          "name": "MCP 在 n8n 中的作用",
+          "description": "n8n 通过 MCP 让 AI Agent 能够调用各种工具和服务",
+          "use_cases": [
+            "让 AI 访问数据库",
+            "让 AI 调用 API",
+            "让 AI 操作文件",
+            "让 AI 执行自定义代码"
+          ]
+        }
+      ]
+    },
+    "tool_types": {
+      "title": "MCP 工具类型",
+      "types": [
+        {
+          "name": "HTTP Request Tool",
+          "description": "让 AI 调用 HTTP API",
+          "example": {
+            "tool_name": "fetch_weather",
+            "description": "获取指定城市的天气信息",
+            "parameters": {
+              "city": "城市名称",
+              "units": "温度单位 (celsius/fahrenheit)"
+            },
+            "usage": "AI 可以说：\"获取北京的天气\"，系统会自动调用这个工具"
+          }
+        },
+        {
+          "name": "Database Tool",
+          "description": "让 AI 查询数据库",
+          "example": {
+            "tool_name": "query_customers",
+            "description": "查询客户信息",
+            "parameters": {
+              "query": "SQL 查询条件",
+              "limit": "返回数量限制"
+            },
+            "usage": "AI 可以说：\"查找最近注册的 10 个客户\""
+          }
+        },
+        {
+          "name": "Code Execution Tool",
+          "description": "让 AI 执行代码",
+          "example": {
+            "tool_name": "calculate",
+            "description": "执行数学计算",
+            "parameters": {
+              "expression": "数学表达式"
+            },
+            "usage": "AI 可以说：\"计算 (123 + 456) * 789\""
+          }
+        },
+        {
+          "name": "File Operation Tool",
+          "description": "让 AI 操作文件",
+          "example": {
+            "tool_name": "read_file",
+            "description": "读取文件内容",
+            "parameters": {
+              "path": "文件路径",
+              "encoding": "编码格式"
+            },
+            "usage": "AI 可以说：\"读取 data.json 文件\""
+          }
+        }
+      ]
+    },
+    "best_practices": {
+      "title": "MCP 使用最佳实践",
+      "practices": [
+        {
+          "name": "清晰的工具描述",
+          "description": "工具描述要让 AI 能够理解何时使用",
+          "example": {
+            "bad": "获取数据",
+            "good": "从数据库查询客户信息，支持按姓名、邮箱、注册时间筛选"
+          }
+        },
+        {
+          "name": "合理的参数设计",
+          "description": "参数要清晰、必要、有默认值",
+          "example": {
+            "tool": "search_products",
+            "parameters": {
+              "keyword": {
+                "type": "string",
+                "required": true,
+                "description": "搜索关键词"
+              },
+              "category": {
+                "type": "string",
+                "required": false,
+                "default": "all",
+                "description": "产品分类"
+              },
+              "limit": {
+                "type": "number",
+                "required": false,
+                "default": 10,
+                "description": "返回数量"
+              }
+            }
+          }
+        },
+        {
+          "name": "错误处理",
+          "description": "工具要有完善的错误处理",
+          "example": {
+            "code": "try {\n    const result = await fetchData(params);\n    return { success: true, data: result };\n} catch (error) {\n    return { \n        success: false, \n        error: error.message,\n        suggestion: \"请检查参数是否正确\"\n    };\n}"
+          }
+        },
+        {
+          "name": "权限控制",
+          "description": "限制工具的访问权限",
+          "example": {
+            "permissions": [
+              "只读数据库访问",
+              "限制文件路径",
+              "API 调用频率限制",
+              "敏感操作需要确认"
+            ]
+          }
+        }
+      ]
+    },
+    "case_studies": {
+      "title": "MCP 实战案例",
+      "cases": [
+        {
+          "name": "智能客服系统",
+          "description": "AI 客服可以查询订单、更新状态、发送通知",
+          "tools": [
+            {
+              "name": "query_order",
+              "description": "查询订单信息"
+            },
+            {
+              "name": "update_order_status",
+              "description": "更新订单状态"
+            },
+            {
+              "name": "send_notification",
+              "description": "发送通知给客户"
+            }
+          ],
+          "workflow": "\n1. 用户问：\"我的订单 #12345 状态如何？\"\n2. AI 调用 query_order(order_id=\"12345\")\n3. AI 回复：\"您的订单已发货，预计明天送达\"\n4. 如果用户要求更新，AI 调用 update_order_status()\n5. AI 调用 send_notification() 通知用户\n"
+        },
+        {
+          "name": "数据分析助手",
+          "description": "AI 可以查询数据、生成图表、导出报告",
+          "tools": [
+            {
+              "name": "query_database",
+              "description": "执行 SQL 查询"
+            },
+            {
+              "name": "generate_chart",
+              "description": "生成数据图表"
+            },
+            {
+              "name": "export_report",
+              "description": "导出 Excel 报告"
+            }
+          ],
+          "workflow": "\n1. 用户问：\"显示本月销售趋势\"\n2. AI 调用 query_database(query=\"SELECT date, SUM(amount) FROM sales WHERE month=current_month GROUP BY date\")\n3. AI 调用 generate_chart(type=\"line\", data=results)\n4. AI 展示图表并分析趋势\n5. 用户要求导出，AI 调用 export_report()\n"
+        },
+        {
+          "name": "内容管理系统",
+          "description": "AI 可以创建、编辑、发布内容",
+          "tools": [
+            {
+              "name": "create_article",
+              "description": "创建文章"
+            },
+            {
+              "name": "upload_image",
+              "description": "上传图片"
+            },
+            {
+              "name": "publish_content",
+              "description": "发布内容"
+            }
+          ],
+          "workflow": "\n1. 用户说：\"创建一篇关于 AI 的文章\"\n2. AI 生成文章内容\n3. AI 调用 create_article(title=\"...\", content=\"...\")\n4. 用户要求添加配图\n5. AI 调用 upload_image() 上传图片\n6. AI 调用 publish_content() 发布\n"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "last_updated": "2025-12-06T12:47:22.771656",
+  "categories": {
+    "workflow_design": "工作流设计",
+    "error_handling": "错误处理",
+    "performance": "性能优化",
+    "security": "安全性",
+    "ai_usage": "AI 使用"
+  },
+  "practices": [
+    {
+      "category": "workflow_design",
+      "title": "模块化设计",
+      "description": "将复杂工作流拆分为多个子工作流",
+      "benefits": [
+        "提高可维护性",
+        "便于复用",
+        "降低复杂度"
+      ],
+      "example": "使用 Execute Workflow 节点调用子工作流"
+    },
+    {
+      "category": "error_handling",
+      "title": "错误处理机制",
+      "description": "为关键节点添加错误处理",
+      "benefits": [
+        "提高稳定性",
+        "便于调试",
+        "避免数据丢失"
+      ],
+      "example": "使用 Error Trigger 节点捕获错误"
+    },
+    {
+      "category": "performance",
+      "title": "批量处理",
+      "description": "使用批量操作提高性能",
+      "benefits": [
+        "减少 API 调用",
+        "提高处理速度",
+        "降低成本"
+      ],
+      "example": "使用 Split In Batches 节点分批处理数据"
+    },
+    {
+      "category": "ai_usage",
+      "title": "Prompt 工程",
+      "description": "优化 AI 提示词以获得更好的结果",
+      "benefits": [
+        "提高准确性",
+        "降低成本",
+        "获得更好的输出"
+      ],
+      "example": "使用结构化提示词和示例"
+    },
+    {
+      "category": "security",
+      "title": "凭证管理",
+      "description": "安全地管理 API 密钥和凭证",
+      "benefits": [
+        "保护敏感信息",
+        "便于管理",
+        "符合安全规范"
+      ],
+      "example": "使用 n8n 凭证系统而不是硬编码"
+    }
+  ]
+}

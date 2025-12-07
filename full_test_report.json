@@ -1,0 +1,26 @@
+{
+  "timestamp": "2025-12-06T14:46:56.935006",
+  "n8n_url": "http://localhost:5679",
+  "total": 4,
+  "passed": 4,
+  "failed": 0,
+  "results": [
+    {
+      "test": "API Connection",
+      "status": "PASS"
+    },
+    {
+      "test": "Create Workflow",
+      "status": "PASS",
+      "workflow_id": "9eMOU5R5cRiM0nOW"
+    },
+    {
+      "test": "Knowledge Base",
+      "status": "PASS"
+    },
+    {
+      "test": "Node Search",
+      "status": "PASS"
+    }
+  ]
+}

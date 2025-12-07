@@ -1,0 +1,81 @@
+{
+  "workflow_generation_pattern": {
+    "name": "Claude 工作流生成模式",
+    "description": "Claude 如何理解需求并生成 n8n 工作流",
+    "steps": [
+      {
+        "step": 1,
+        "name": "需求理解",
+        "description": "Claude 分析用户的自然语言描述",
+        "example": "用户说：\"我想每天早上从 API 获取数据并发送到 Slack\""
+      },
+      {
+        "step": 2,
+        "name": "节点识别",
+        "description": "Claude 识别需要的 n8n 节点",
+        "nodes": [
+          "Schedule Trigger",
+          "HTTP Request",
+          "Slack"
+        ]
+      },
+      {
+        "step": 3,
+        "name": "参数配置",
+        "description": "Claude 生成每个节点的配置",
+        "config_example": {
+          "Schedule": {
+            "cron": "0 8 * * *"
+          },
+          "HTTP Request": {
+            "method": "GET",
+            "url": "https://api.example.com/data"
+          },
+          "Slack": {
+            "channel": "#general",
+            "message": "{{$json.data}}"
+          }
+        }
+      },
+      {
+        "step": 4,
+        "name": "连接关系",
+        "description": "Claude 确定节点之间的连接",
+        "connections": [
+          "Schedule -> HTTP Request",
+          "HTTP Request -> Slack"
+        ]
+      },
+      {
+        "step": 5,
+        "name": "生成 JSON",
+        "description": "Claude 生成完整的 n8n 工作流 JSON",
+        "output": "workflow.json"
+      },
+      {
+        "step": 6,
+        "name": "通过 MCP 创建",
+        "description": "Claude 调用 n8n MCP 服务器创建工作流",
+        "mcp_tool": "create_workflow"
+      }
+    ],
+    "key_capabilities": [
+      "理解自然语言需求",
+      "知道 500+ n8n 节点",
+      "智能参数配置",
+      "错误处理和优化",
+      "测试和验证"
+    ]
+  },
+  "workflow_optimization_pattern": {
+    "name": "Claude 工作流优化模式",
+    "description": "Claude 如何分析和优化现有工作流",
+    "analysis_points": [
+      "性能瓶颈识别",
+      "错误处理改进",
+      "节点简化建议",
+      "最佳实践应用",
+      "安全性检查"
+    ]
+  }
+}

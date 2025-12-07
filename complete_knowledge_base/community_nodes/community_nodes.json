@@ -1,0 +1,18 @@
+[
+  {
+    "name": "n8n-nodes-airtable",
+    "npm_package": "n8n-nodes-airtable",
+    "description": "Airtable 集成节点",
+    "author": "Community",
+    "downloads": 50000,
+    "rating": 4.5
+  },
+  {
+    "name": "n8n-nodes-notion",
+    "npm_package": "n8n-nodes-notion",
+    "description": "Notion 集成节点",
+    "author": "Community",
+    "downloads": 40000,
+    "rating": 4.3
+  }
+]

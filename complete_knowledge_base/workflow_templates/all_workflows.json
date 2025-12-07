@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ai-agent-chat",
+    "name": "AI agent chat",
+    "description": "使用 AI Agent 创建智能聊天机器人",
+    "category": "AI",
+    "author": "n8n Team",
+    "views": 50000,
+    "uses": 5000,
+    "tags": [
+      "AI",
+      "Chat",
+      "Agent",
+      "LangChain"
+    ],
+    "nodes_used": [
+      "Chat Trigger",
+      "AI Agent",
+      "OpenAI Chat Model",
+      "Window Buffer Memory"
+    ],
+    "use_case": "创建可以记住对话历史的 AI 聊天机器人",
+    "difficulty": "Intermediate",
+    "workflow_json": {
+      "name": "AI agent chat",
+      "nodes": [
+        {
+          "type": "n8n-nodes-langchain.chatTrigger",
+          "name": "Chat Trigger"
+        },
+        {
+          "type": "n8n-nodes-langchain.agent",
+          "name": "AI Agent"
+        }
+      ]
+    }
+  },
+  {
+    "id": "scrape-summarize-ai",
+    "name": "Scrape and summarize webpages with AI",
+    "description": "抓取网页内容并使用 AI 生成摘要",
+    "category": "AI",
+    "author": "Community",
+    "views": 30000,
+    "uses": 3000,
+    "tags": [
+      "AI",
+      "Web Scraping",
+      "Summarization"
+    ],
+    "nodes_used": [
+      "HTTP Request",
+      "HTML Extract",
+      "OpenAI",
+      "Set"
+    ],
+    "use_case": "自动抓取文章并生成摘要",
+    "difficulty": "Beginner"
+  }
+]

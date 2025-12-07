@@ -1,0 +1,112 @@
+{
+    "name": "AI 后端测试工作流",
+    "nodes": [
+        {
+            "parameters": {},
+            "id": "trigger-node",
+            "name": "手动触发",
+            "type": "n8n-nodes-base.manualTrigger",
+            "typeVersion": 1,
+            "position": [
+                250,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "method": "POST",
+                "url": "http://host.docker.internal:8010/ai/chat",
+                "sendHeaders": true,
+                "headerParameters": {
+                    "parameters": [
+                        {
+                            "name": "Content-Type",
+                            "value": "application/json"
+                        }
+                    ]
+                },
+                "sendBody": true,
+                "bodyParameters": {
+                    "parameters": [
+                        {
+                            "name": "message",
+                            "value": "添加一个 HTTP Request 节点"
+                        },
+                        {
+                            "name": "context",
+                            "value": "{}"
+                        },
+                        {
+                            "name": "history",
+                            "value": "[]"
+                        }
+                    ]
+                },
+                "options": {}
+            },
+            "id": "http-node",
+            "name": "调用 AI 聊天",
+            "type": "n8n-nodes-base.httpRequest",
+            "typeVersion": 4.2,
+            "position": [
+                450,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "values": {
+                    "string": [
+                        {
+                            "name": "ai_response",
+                            "value": "={{ $json.response }}"
+                        },
+                        {
+                            "name": "action_count",
+                            "value": "={{ $json.actions.length }}"
+                        }
+                    ]
+                },
+                "options": {}
+            },
+            "id": "set-node",
+            "name": "提取响应",
+            "type": "n8n-nodes-base.set",
+            "typeVersion": 3.4,
+            "position": [
+                650,
+                300
+            ]
+        }
+    ],
+    "connections": {
+        "手动触发": {
+            "main": [
+                [
+                    {
+                        "node": "调用 AI 聊天",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "调用 AI 聊天": {
+            "main": [
+                [
+                    {
+                        "node": "提取响应",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        }
+    },
+    "active": false,
+    "settings": {
+        "executionOrder": "v1"
+    },
+    "versionId": "1",
+    "tags": []
+}

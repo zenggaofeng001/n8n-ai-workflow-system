@@ -1,0 +1,265 @@
+{
+  "name": "Document to Chat RAG Pipeline",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "node0",
+      "name": "Upload Form",
+      "type": "form",
+      "typeVersion": 1,
+      "position": [
+        250,
+        300
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "node1",
+      "name": "Read File",
+      "type": "readBinaryFile",
+      "typeVersion": 1,
+      "position": [
+        450,
+        300
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "node2",
+      "name": "Split Text",
+      "type": "textSplitterCharacterTextSplitter",
+      "typeVersion": 1,
+      "position": [
+        650,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "model": "text-embedding-ada-002"
+      },
+      "id": "node3",
+      "name": "Generate Embeddings",
+      "type": "embeddingsOpenAi",
+      "typeVersion": 1,
+      "position": [
+        850,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "insert"
+      },
+      "id": "node4",
+      "name": "Save to Pinecone",
+      "type": "vectorStorePinecone",
+      "typeVersion": 1,
+      "position": [
+        1050,
+        300
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "node5",
+      "name": "Chat Interface",
+      "type": "chatTrigger",
+      "typeVersion": 1,
+      "position": [
+        250,
+        500
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "retrieve",
+        "topK": 5
+      },
+      "id": "node6",
+      "name": "Retrieve Context",
+      "type": "vectorStorePinecone",
+      "typeVersion": 1,
+      "position": [
+        450,
+        500
+      ]
+    },
+    {
+      "parameters": {
+        "model": "gpt-3.5-turbo"
+      },
+      "id": "node7",
+      "name": "Generate Answer",
+      "type": "lmChatOpenAi",
+      "typeVersion": 1,
+      "position": [
+        650,
+        500
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "node8",
+      "name": "Check Confidence",
+      "type": "if",
+      "typeVersion": 1,
+      "position": [
+        850,
+        500
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "node9",
+      "name": "Log Interaction",
+      "type": "mySql",
+      "typeVersion": 1,
+      "position": [
+        1050,
+        500
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "node10",
+      "name": "Daily Report Trigger",
+      "type": "scheduleTrigger",
+      "typeVersion": 1,
+      "position": [
+        250,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "subject": "每日 RAG 查询报告",
+        "body": "今日查询总数: {{$json.totalQueries}}"
+      },
+      "id": "node11",
+      "name": "Send Summary Email",
+      "type": "gmail",
+      "typeVersion": 1,
+      "position": [
+        450,
+        700
+      ]
+    }
+  ],
+  "connections": {
+    "Upload Form": {
+      "main": [
+        [
+          {
+            "node": "Read File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read File": {
+      "main": [
+        [
+          {
+            "node": "Split Text",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Text": {
+      "main": [
+        [
+          {
+            "node": "Generate Embeddings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Embeddings": {
+      "main": [
+        [
+          {
+            "node": "Save to Pinecone",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chat Interface": {
+      "main": [
+        [
+          {
+            "node": "Retrieve Context",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Retrieve Context": {
+      "main": [
+        [
+          {
+            "node": "Generate Answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Answer": {
+      "main": [
+        [
+          {
+            "node": "Check Confidence",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Confidence": {
+      "main": [
+        [
+          {
+            "node": "Log Interaction",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Daily Report Trigger": {
+      "main": [
+        [
+          {
+            "node": "Log Interaction",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log Interaction": {
+      "main": [
+        [
+          {
+            "node": "Send Summary Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {},
+  "tags": [],
+  "_file_path": "generated_workflow.json"
+}

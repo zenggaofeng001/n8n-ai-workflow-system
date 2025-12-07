@@ -1,0 +1,147 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-12-06T14:10:05.623381",
+  "sections": {
+    "basic_principles": {
+      "title": "AI 提示词基础原则",
+      "principles": [
+        {
+          "name": "清晰明确",
+          "description": "提示词要清晰、具体、无歧义",
+          "example": {
+            "bad": "帮我写点东西",
+            "good": "写一篇 500 字的产品介绍，重点介绍功能和优势"
+          }
+        },
+        {
+          "name": "提供上下文",
+          "description": "给 AI 足够的背景信息",
+          "example": {
+            "bad": "翻译这段文字",
+            "good": "将以下技术文档从英文翻译成中文，保持专业术语准确性"
+          }
+        },
+        {
+          "name": "指定格式",
+          "description": "明确输出格式要求",
+          "example": {
+            "bad": "总结这篇文章",
+            "good": "用 3 个要点总结这篇文章，每个要点不超过 50 字"
+          }
+        },
+        {
+          "name": "角色设定",
+          "description": "让 AI 扮演特定角色",
+          "example": {
+            "prompt": "你是一位资深的技术文档编写专家，擅长将复杂技术概念用简单易懂的语言解释"
+          }
+        },
+        {
+          "name": "分步指导",
+          "description": "将复杂任务分解为步骤",
+          "example": {
+            "prompt": "请按以下步骤分析数据：\n1. 识别关键指标\n2. 计算趋势\n3. 发现异常\n4. 提供建议"
+          }
+        }
+      ]
+    },
+    "n8n_specific": {
+      "title": "n8n AI 节点提示词技巧",
+      "techniques": [
+        {
+          "name": "使用表达式引用数据",
+          "description": "在提示词中引用前置节点的数据",
+          "example": {
+            "prompt": "分析以下数据：{{ $json.data }}",
+            "explanation": "使用 {{ }} 语法引用节点数据"
+          }
+        },
+        {
+          "name": "动态提示词",
+          "description": "根据输入动态构建提示词",
+          "example": {
+            "prompt": "根据用户类型 {{ $json.userType }} 生成个性化回复：\n- VIP 用户：提供详细的专属服务信息\n- 普通用户：提供标准服务信息\n- 新用户：提供欢迎和引导信息"
+          }
+        },
+        {
+          "name": "结构化输出",
+          "description": "要求 AI 返回 JSON 格式",
+          "example": {
+            "prompt": "分析以下文本并返回 JSON 格式：\n{\n  \"sentiment\": \"positive/negative/neutral\",\n  \"keywords\": [\"关键词1\", \"关键词2\"],\n  \"summary\": \"摘要\"\n}"
+          }
+        },
+        {
+          "name": "多语言处理",
+          "description": "处理多语言内容",
+          "example": {
+            "prompt": "检测以下文本的语言，然后翻译成英文：\n文本：{{ $json.text }}\n输出格式：\n{\n  \"detected_language\": \"语言代码\",\n  \"original_text\": \"原文\",\n  \"translated_text\": \"译文\"\n}"
+          }
+        }
+      ]
+    },
+    "advanced_techniques": {
+      "title": "高级提示词技巧",
+      "techniques": [
+        {
+          "name": "Few-Shot Learning",
+          "description": "提供示例来引导 AI",
+          "example": {
+            "prompt": "将产品名称转换为 URL slug：\n\n示例：\n输入：iPhone 15 Pro Max\n输出：iphone-15-pro-max\n\n输入：MacBook Air M2\n输出：macbook-air-m2\n\n现在处理：{{ $json.productName }}"
+          }
+        },
+        {
+          "name": "Chain of Thought",
+          "description": "让 AI 展示思考过程",
+          "example": {
+            "prompt": "分析这个问题，请按以下步骤思考：\n1. 理解问题的核心\n2. 列出可能的解决方案\n3. 评估每个方案的优缺点\n4. 给出最佳建议\n\n问题：{{ $json.question }}"
+          }
+        },
+        {
+          "name": "Self-Consistency",
+          "description": "多次生成并选择最佳结果",
+          "example": {
+            "prompt": "生成 3 个不同版本的标题，然后选择最吸引人的一个：\n内容：{{ $json.content }}\n要求：标题要简洁、有吸引力、包含关键词"
+          }
+        },
+        {
+          "name": "Prompt Chaining",
+          "description": "将复杂任务分解为多个提示词",
+          "example": {
+            "step1": "第一步：提取文章的关键信息",
+            "step2": "第二步：基于关键信息生成摘要",
+            "step3": "第三步：将摘要翻译成多种语言"
+          }
+        }
+      ]
+    },
+    "templates": {
+      "title": "常见场景提示词模板",
+      "templates": [
+        {
+          "scenario": "内容总结",
+          "prompt": "请总结以下内容：\n\n内容：{{ $json.content }}\n\n要求：\n- 长度：不超过 200 字\n- 格式：3-5 个要点\n- 重点：突出关键信息和结论"
+        },
+        {
+          "scenario": "情感分析",
+          "prompt": "分析以下文本的情感倾向：\n\n文本：{{ $json.text }}\n\n请返回 JSON 格式：\n{\n  \"sentiment\": \"positive/negative/neutral\",\n  \"confidence\": 0.0-1.0,\n  \"keywords\": [\"关键词\"],\n  \"explanation\": \"简短解释\"\n}"
+        },
+        {
+          "scenario": "数据提取",
+          "prompt": "从以下文本中提取结构化信息：\n\n文本：{{ $json.text }}\n\n提取以下字段：\n- 姓名\n- 邮箱\n- 电话\n- 公司\n- 职位\n\n返回 JSON 格式"
+        },
+        {
+          "scenario": "内容生成",
+          "prompt": "根据以下信息生成产品描述：\n\n产品名称：{{ $json.name }}\n特点：{{ $json.features }}\n目标用户：{{ $json.audience }}\n\n要求：\n- 长度：300-500 字\n- 风格：专业但易懂\n- 包含：功能介绍、使用场景、优势"
+        },
+        {
+          "scenario": "代码生成",
+          "prompt": "生成 JavaScript 代码来实现以下功能：\n\n需求：{{ $json.requirement }}\n\n要求：\n- 使用现代 ES6+ 语法\n- 添加注释说明\n- 包含错误处理\n- 返回可直接运行的代码"
+        },
+        {
+          "scenario": "翻译",
+          "prompt": "将以下文本翻译成 {{ $json.targetLanguage }}：\n\n原文：{{ $json.text }}\n\n要求：\n- 保持原意\n- 符合目标语言习惯\n- 保留专业术语\n- 如有不确定的地方，提供多个选项"
+        }
+      ]
+    }
+  }
+}

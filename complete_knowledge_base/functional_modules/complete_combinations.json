@@ -1,0 +1,108 @@
+{
+  "last_updated": "2025-12-06 14:02:34",
+  "total_combinations": 8,
+  "combinations": [
+    {
+      "id": "smart_news_system",
+      "name": "智能新闻系统",
+      "modules": [
+        "rss_news_processing",
+        "text_translation",
+        "notion_sync",
+        "feishu_integration"
+      ],
+      "workflow": "RSS 新闻 → AI 翻译 → Notion 存储 → 飞书通知",
+      "description": "自动化新闻聚合、翻译、归档和分发",
+      "use_case": "媒体、内容团队"
+    },
+    {
+      "id": "ai_content_pipeline",
+      "name": "AI 内容创作流水线",
+      "modules": [
+        "ai_chat",
+        "text_to_image",
+        "notion_sync",
+        "multi_channel_notification"
+      ],
+      "workflow": "AI 生成文本 → 生成配图 → Notion 归档 → 多渠道发布",
+      "description": "全自动内容创作和发布",
+      "use_case": "内容创作者、营销团队"
+    },
+    {
+      "id": "data_analysis_report",
+      "name": "数据分析报告系统",
+      "modules": [
+        "data_etl",
+        "ai_chat",
+        "scheduled_report",
+        "email_automation"
+      ],
+      "workflow": "数据采集 → AI 分析 → 生成报告 → 邮件发送",
+      "description": "自动化数据分析和报告生成",
+      "use_case": "数据分析师、管理层"
+    },
+    {
+      "id": "smart_customer_service",
+      "name": "智能客服系统",
+      "modules": [
+        "rag_qa",
+        "feishu_integration",
+        "email_automation"
+      ],
+      "workflow": "RAG 问答 → 飞书通知人工 → 邮件跟进",
+      "description": "AI 客服 + 人工协作",
+      "use_case": "客服团队"
+    },
+    {
+      "id": "video_creation_workflow",
+      "name": "视频创作工作流",
+      "modules": [
+        "text_to_image",
+        "image_to_video",
+        "notion_sync",
+        "slack_integration"
+      ],
+      "workflow": "文本 → 图片 → 视频 → 归档 → 通知",
+      "description": "自动化视频创作流程",
+      "use_case": "视频创作者、营销团队"
+    },
+    {
+      "id": "monitoring_system",
+      "name": "全方位监控系统",
+      "modules": [
+        "monitoring_alert",
+        "multi_channel_notification",
+        "scheduled_report"
+      ],
+      "workflow": "监控检查 → 异常告警 → 定期报告",
+      "description": "系统监控和告警",
+      "use_case": "运维团队、开发团队"
+    },
+    {
+      "id": "knowledge_management",
+      "name": "知识管理系统",
+      "modules": [
+        "web_scraping",
+        "text_summarization",
+        "notion_sync",
+        "rag_qa"
+      ],
+      "workflow": "内容采集 → AI 总结 → Notion 存储 → RAG 问答",
+      "description": "自动化知识管理",
+      "use_case": "研究团队、知识工作者"
+    },
+    {
+      "id": "social_media_automation",
+      "name": "社交媒体自动化",
+      "modules": [
+        "ai_chat",
+        "text_to_image",
+        "scheduled_report",
+        "multi_channel_notification"
+      ],
+      "workflow": "AI 生成内容 → 生成配图 → 定时发布 → 多平台分发",
+      "description": "社交媒体内容自动化",
+      "use_case": "社交媒体运营"
+    }
+  ]
+}

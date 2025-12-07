@@ -1,0 +1,140 @@
+{
+  "timestamp": "2025-12-06T15:09:00.792168",
+  "summary": {
+    "total_workflows": 1,
+    "healthy_workflows": 0,
+    "unhealthy_workflows": 1,
+    "fixed_workflows": 1,
+    "total_nodes": 12,
+    "total_invalid": 12,
+    "executable_workflows": 0
+  },
+  "check_reports": [
+    {
+      "name": "Document to Chat RAG Pipeline",
+      "id": "unknown",
+      "total_nodes": 12,
+      "valid_nodes": 0,
+      "invalid_nodes": [
+        {
+          "name": "Upload Form",
+          "type": "n8n-nodes-base.form",
+          "position": [
+            250,
+            300
+          ]
+        },
+        {
+          "name": "Read File",
+          "type": "n8n-nodes-base.readBinaryFile",
+          "position": [
+            450,
+            300
+          ]
+        },
+        {
+          "name": "Split Text",
+          "type": "n8n-nodes-langchain.textSplitter",
+          "position": [
+            650,
+            300
+          ]
+        },
+        {
+          "name": "Generate Embeddings",
+          "type": "n8n-nodes-langchain.embeddingsOpenAi",
+          "position": [
+            850,
+            300
+          ]
+        },
+        {
+          "name": "Save to Pinecone",
+          "type": "n8n-nodes-langchain.vectorStorePinecone",
+          "position": [
+            1050,
+            300
+          ]
+        },
+        {
+          "name": "Chat Interface",
+          "type": "n8n-nodes-langchain.chatTrigger",
+          "position": [
+            250,
+            500
+          ]
+        },
+        {
+          "name": "Retrieve Context",
+          "type": "n8n-nodes-langchain.retrieverPinecone",
+          "position": [
+            450,
+            500
+          ]
+        },
+        {
+          "name": "Generate Answer",
+          "type": "n8n-nodes-langchain.lmChatOpenAi",
+          "position": [
+            650,
+            500
+          ]
+        },
+        {
+          "name": "Check Confidence",
+          "type": "n8n-nodes-base.if",
+          "position": [
+            850,
+            500
+          ]
+        },
+        {
+          "name": "Log Interaction",
+          "type": "n8n-nodes-base.mysql",
+          "position": [
+            1050,
+            500
+          ]
+        },
+        {
+          "name": "Daily Report Trigger",
+          "type": "n8n-nodes-base.scheduleTrigger",
+          "position": [
+            250,
+            700
+          ]
+        },
+        {
+          "name": "Send Summary Email",
+          "type": "n8n-nodes-base.gmail",
+          "position": [
+            450,
+            700
+          ]
+        }
+      ],
+      "status": "unhealthy"
+    }
+  ],
+  "fix_logs": [
+    {
+      "workflow": "Document to Chat RAG Pipeline",
+      "logs": [
+        "✅ 修复节点 'Upload Form': n8n-nodes-base.form -> form",
+        "✅ 修复节点 'Read File': n8n-nodes-base.readBinaryFile -> readBinaryFile",
+        "✅ 修复节点 'Split Text': n8n-nodes-langchain.textSplitter -> textSplitterCharacterTextSplitter",
+        "✅ 修复节点 'Generate Embeddings': n8n-nodes-langchain.embeddingsOpenAi -> embeddingsOpenAi",
+        "✅ 修复节点 'Save to Pinecone': n8n-nodes-langchain.vectorStorePinecone -> vectorStorePinecone",
+        "✅ 修复节点 'Chat Interface': n8n-nodes-langchain.chatTrigger -> chatTrigger",
+        "❌ 无法找到 'Retrieve Context' (n8n-nodes-langchain.retrieverPinecone) 的替代节点",
+        "✅ 修复节点 'Generate Answer': n8n-nodes-langchain.lmChatOpenAi -> lmChatOpenAi",
+        "✅ 修复节点 'Check Confidence': n8n-nodes-base.if -> if",
+        "✅ 修复节点 'Log Interaction': n8n-nodes-base.mysql -> mySql",
+        "✅ 修复节点 'Daily Report Trigger': n8n-nodes-base.scheduleTrigger -> scheduleTrigger",
+        "✅ 修复节点 'Send Summary Email': n8n-nodes-base.gmail -> gmail"
+      ],
+      "fixed_path": "workflows_fixed\\Document to Chat RAG Pipeline_fixed.json"
+    }
+  ],
+  "verification_results": []
+}

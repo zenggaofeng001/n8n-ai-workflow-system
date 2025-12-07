@@ -1,0 +1,78 @@
+{
+  "last_updated": "2025-12-06T12:47:22.772656",
+  "categories": {},
+  "cases": [
+    {
+      "id": "ai_content_pipeline",
+      "title": "AI 内容生产流水线",
+      "description": "自动化内容创作、审核、发布流程",
+      "industry": "媒体/营销",
+      "complexity": "中等",
+      "required_nodes": [
+        "OpenAI",
+        "HTTP Request",
+        "IF",
+        "Set"
+      ],
+      "workflow_steps": [
+        "接收内容主题",
+        "使用 AI 生成内容",
+        "内容质量检查",
+        "发布到多个平台"
+      ],
+      "benefits": [
+        "节省时间",
+        "提高产量",
+        "保持一致性"
+      ]
+    },
+    {
+      "id": "customer_support_automation",
+      "title": "智能客服自动化",
+      "description": "使用 AI 自动回答客户问题",
+      "industry": "客服/电商",
+      "complexity": "高",
+      "required_nodes": [
+        "Webhook",
+        "OpenAI",
+        "Vector Store",
+        "Postgres"
+      ],
+      "workflow_steps": [
+        "接收客户问题",
+        "从知识库检索相关信息",
+        "使用 AI 生成回答",
+        "记录对话历史"
+      ],
+      "benefits": [
+        "24/7 服务",
+        "降低成本",
+        "提高响应速度"
+      ]
+    },
+    {
+      "id": "data_enrichment",
+      "title": "数据增强与分析",
+      "description": "自动收集、增强和分析数据",
+      "industry": "数据分析",
+      "complexity": "中等",
+      "required_nodes": [
+        "HTTP Request",
+        "OpenAI",
+        "Postgres",
+        "Gmail"
+      ],
+      "workflow_steps": [
+        "从多个源收集数据",
+        "使用 AI 提取关键信息",
+        "存储到数据库",
+        "生成分析报告"
+      ],
+      "benefits": [
+        "自动化数据处理",
+        "深度洞察",
+        "节省人力"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# n8n 知识库同步系统依赖
+
+# HTTP 请求
+requests>=2.31.0
+
+# 任务调度
+schedule>=1.2.0
+
+# 数据处理
+python-dateutil>=2.8.2
+
+# 可选：进度条显示
+tqdm>=4.66.0
+
+# 可选：更好的日志
+colorama>=0.4.6

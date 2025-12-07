@@ -1,0 +1,41 @@
+{
+  "last_updated": "2025-12-06 13:59:21",
+  "dependencies": {
+    "rss_news_processing": {
+      "required_nodes": [
+        "n8n-nodes-base.rssFeedRead",
+        "n8n-nodes-base.splitInBatches",
+        "n8n-nodes-base.openAi",
+        "n8n-nodes-base.set"
+      ],
+      "optional_nodes": [],
+      "required_credentials": [],
+      "compatible_with": []
+    },
+    "text_to_image": {
+      "required_nodes": [
+        "n8n-nodes-base.webhook",
+        "n8n-nodes-base.openAi",
+        "n8n-nodes-base.respondToWebhook"
+      ],
+      "optional_nodes": [],
+      "required_credentials": [],
+      "compatible_with": []
+    },
+    "notion_sync": {
+      "required_nodes": [
+        "n8n-nodes-base.scheduleTrigger",
+        "n8n-nodes-base.httpRequest",
+        "n8n-nodes-base.code",
+        "n8n-nodes-base.notion"
+      ],
+      "optional_nodes": [],
+      "required_credentials": [],
+      "compatible_with": [
+        "rss_news_processing",
+        "data_etl",
+        "ai_chat"
+      ]
+    }
+  }
+}
