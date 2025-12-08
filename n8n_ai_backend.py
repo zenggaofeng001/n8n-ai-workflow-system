@@ -1,20 +1,3 @@
-#!/usr/bin/env python3
-"""
-n8n AI 后端服务
-提供完整的 AI 工作流创建、编辑、调试功能
-"""
-
-import os
-import json
-import logging
-import requests
-from typing import Dict, List, Any, Optional
-from fastapi import FastAPI, HTTPException
-from fastapi.middleware.cors import CORSMiddleware
-from pydantic import BaseModel
-import google.generativeai as genai
-
-logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # 配置

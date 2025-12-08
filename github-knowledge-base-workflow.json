@@ -1,0 +1,97 @@
+{
+    "name": "GitHub知识库调用示例",
+    "nodes": [
+        {
+            "parameters": {},
+            "name": "Start",
+            "type": "n8n-nodes-base.start",
+            "typeVersion": 1,
+            "position": [
+                250,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "url": "https://api.github.com/repos/zenggaofeng001/n8n-ai-workflow-system/contents/knowledge_base",
+                "authentication": "predefinedCredentialType",
+                "nodeCredentialType": "headerAuth",
+                "options": {
+                    "headers": {
+                        "Accept": "application/vnd.github.v3+json"
+                    }
+                }
+            },
+            "name": "获取知识库列表",
+            "type": "n8n-nodes-base.httpRequest",
+            "typeVersion": 3,
+            "position": [
+                450,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "jsCode": "// 解析GitHub返回的文件列表\nconst files = items[0].json;\n\nconst result = files.map(file => ({\n  json: {\n    name: file.name,\n    path: file.path,\n    download_url: file.download_url,\n    type: file.type\n  }\n}));\n\nreturn result;"
+            },
+            "name": "解析文件列表",
+            "type": "n8n-nodes-base.code",
+            "typeVersion": 2,
+            "position": [
+                650,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "url": "={{ $json.download_url }}",
+                "options": {}
+            },
+            "name": "下载文件内容",
+            "type": "n8n-nodes-base.httpRequest",
+            "typeVersion": 3,
+            "position": [
+                850,
+                300
+            ]
+        }
+    ],
+    "connections": {
+        "Start": {
+            "main": [
+                [
+                    {
+                        "node": "获取知识库列表",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "获取知识库列表": {
+            "main": [
+                [
+                    {
+                        "node": "解析文件列表",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "解析文件列表": {
+            "main": [
+                [
+                    {
+                        "node": "下载文件内容",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        }
+    },
+    "active": false,
+    "settings": {},
+    "tags": []
+}
