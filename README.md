@@ -1,197 +1,139 @@
-# 🎛️ n8n 智能管理系统
+# n8n AI Workflow System
 
-一个集成 **React 文档展示 + n8n 工作流引擎 + Docker 容器管理** 的三位一体智能管理平台。
+> 🤖 AI-powered workflow automation system built on [n8n](https://n8n.io), specializing in content creation, intelligent research coordination, and multi-agent task orchestration.
 
-## 🏗️ 系统架构（三位一体）
+[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/zenggaofeng001/n8n-ai-workflow-system)](https://github.com/zenggaofeng001/n8n-ai-workflow-system/stargazers/)
 
-```
-┌─────────────────────────────────────────────────────┐
-│           React 文档展示层（前端）                    │
-│    - MCP 工具文档                                    │
-│    - 工作流使用指南                                  │
-│    - 系统配置说明                                    │
-└────────────────┬────────────────────────────────────┘
-                 │
-        ┌────────┴────────┐
-        │                 │
-┌───────▼──────┐  ┌──────▼────────┐
-│  n8n 工作流  │  │ Docker 容器   │
-│   引擎       │◄─┤   管理        │
-│  (5679)      │  │  (8888)       │
-└──────────────┘  └───────────────┘
-```
+## What This Does
 
-## ✨ 核心功能
+This system extends n8n with AI capabilities:
 
-### 1. 📚 React 文档展示系统
-- MCP 工具完整文档
-- n8n 工作流使用指南
-- 系统配置和最佳实践
-- 现代化 UI 界面
+- **Auto Node Knowledge Graph** — Scans and maps all available n8n nodes automatically
+- **AI Workflow Generator** — Creates n8n workflows from natural language prompts using LangChain + Gemini
+- **Intelligent Research Coordinator** — Multi-agent pipeline for content research, analysis, and synthesis
+- **Auto Backend Health Check** — Monitors AI backend services (Gemini, DeepSeek) with automatic failover
+- **Knowledge Base Sync** — Keeps n8n workflow knowledge updated from official docs
+- **Content Creation Pipeline** — Automated pipeline for generating, optimizing, and publishing content
 
-### 2. 🔄 n8n 工作流引擎
-- 可视化工作流编辑
-- 自动化任务执行
-- 集成 500+ 节点
-- AI Agent 支持
+## Architecture
 
-### 3. 🐳 Docker 容器管理
-- 实时容器状态监控
-- 快捷容器操作（启动/停止/重启）
-- Docker API 代理服务
-- 容器网络管理
+\\\
+User Request
+    ↓
+n8n Workflow Engine
+    ↓
+AI Backend (Gemini / DeepSeek via LangChain)
+    ↓
+Auto Node Selector (knowledge graph)
+    ↓
+Workflow Execution / Output
+\\\
 
-### 4. 🎛️ 智能控制面板
-- Tampermonkey 浏览器插件
-- 按 `Ctrl+Shift+M` 快速调出
-- 集成 Docker 管理
-- n8n 快捷操作
+## Prerequisites
 
-## 🚀 快速开始
+- Python 3.8+
+- Docker & Docker Compose
+- n8n instance (self-hosted recommended)
+- API keys: Google Gemini / DeepSeek (optional)
 
-### 环境要求
+## Quick Start
 
-- **Node.js** 16.x+ （前端文档系统）
-- **Docker Desktop** （容器管理）
-- **Python 3.8+** （Docker API 代理）
-- **浏览器** Chrome/Edge（Tampermonkey 支持）
+\\\ash
+# Clone the repo
+git clone https://github.com/zenggaofeng001/n8n-ai-workflow-system.git
+cd n8n-ai-workflow-system
 
-### 安装步骤
+# Install Python dependencies
+pip install -r requirements-sync.txt
+pip install -r requirements-ai-backend.txt
 
-#### 1. 前端文档系统
+# Start n8n with AI backend
+docker-compose -f docker-compose-n8n-ai.yml up -d
 
-```bash
-# 安装依赖
-npm install
+# Run health check
+python system_health_check.py
 
-# 启动开发服务器
-npm run dev
-# 访问 http://localhost:3000
-```
+# Run the AI workflow test
+python test_n8n_ai_e2e.py
+\\\
 
-#### 2. Docker API 代理
+## Core Scripts
 
-```bash
-# 安装 Python 依赖
-pip install -r requirements-proxy.txt
+| Script | Purpose |
+|--------|---------|
+| \system_health_check.py\ | Check all AI backend services health |
+| \	est_n8n_ai_e2e.py\ | End-to-end test of AI workflow pipeline |
+| \workflow_analyzer.py\ | Analyze and optimize n8n workflows |
+| \uto_knowledge_updater.py\ | Auto-sync n8n node documentation |
+| \gemini_workflow_generator.py\ | Generate workflows from prompts |
+| \uto_node_health_check.py\ | Monitor LangChain nodes availability |
 
-# 启动代理服务
-python docker-api-proxy.py
-# 运行在 http://localhost:8888
-```
+## Project Structure
 
-#### 3. n8n 工作流引擎
+\\\
+n8n-ai-workflow-system/
+├── ai-backend-service.py      # Core AI backend service
+├── auto_start_ai_backend.py   # Auto-restart wrapper
+├── workflow_analyzer.py        # Workflow analysis tool
+├── system_health_check.py      # System health monitor
+├── auto_knowledge_updater.py   # Knowledge sync
+├── langchain-installation-guide.md
+├── 安装说明.md                  # Chinese setup guide
+├── docker-compose-n8n-ai.yml   # Docker stack
+└── README.md
+\\\
 
-```bash
-# 使用 Docker 启动 n8n
-docker run -it --rm \
-  --name n8n \
-  -p 5679:5678 \
-  -v ~/.n8n:/home/node/.n8n \
-  n8nio/n8n
+## Configuration
 
-# 访问 http://localhost:5679
-```
+Copy \.env.example\ to \.env\ and fill in:
 
-#### 4. 智能控制面板（可选）
+\\\env
+GEMINI_API_KEY=your_gemini_key_here
+DEEPSEEK_API_KEY=your_deepseek_key_here
+N8N_URL=http://localhost:5678
+N8N_API_KEY=your_n8n_api_key
+\\\
 
-1. 安装 [Tampermonkey](https://www.tampermonkey.net/)
-2. 导入 `n8n-control-panel.user.js`
-3. 访问 n8n 界面
-4. 按 `Ctrl+Shift+M` 打开控制面板
+## Features in Detail
 
-## 📦 项目结构
+### AI Workflow Generator
 
-```
-n8ngongzuoliu/
-├── 📱 前端文档系统
-│   ├── components/          # 17个 React 组件
-│   ├── App.tsx             # 主应用
-│   ├── index.html          # 入口页面
-│   ├── vite.config.ts      # Vite 配置
-│   └── package.json
-│
-├── 🐳 Docker 管理
-│   ├── docker-api-proxy.py # API 代理服务
-│   └── requirements-proxy.txt
-│
-├── 🎛️ 控制面板
-│   ├── n8n-control-panel.user.js  # Tampermonkey 脚本
-│   ├── n8n-ai-assistant.user.js   # AI 助手
-│   └── test-panel.html            # 测试页面
-│
-├── 📚 文档
-│   ├── 安装说明.md
-│   ├── 快速开始.md
-│   ├── 系统架构说明.md
-│   └── docs/tutorials/
-│
-└── 🔧 工具脚本（可选）
-    └── （各种 Python 辅助脚本）
-```
+Generate n8n workflows from natural language:
 
-## 🎯 核心服务端口
+\\\ash
+python gemini_workflow_generator.py
+\\\
 
-| 服务 | 端口 | 说明 |
-|------|------|------|
-| 📚 文档系统 | 3000 | React 前端界面 |
-| 🔄 n8n 引擎 | 5679 | 工作流编辑器 |
-| 🐳 Docker API | 8888 | 容器管理代理 |
+### Auto Node Health Check
 
-## 🔑 快捷键
+Automatically test and report on all LangChain nodes:
 
-| 快捷键 | 功能 |
-|--------|------|
-| `Ctrl+Shift+M` | 打开/关闭控制面板 |
-| `Esc` | 关闭控制面板 |
+\\\ash
+python auto_node_health_check.py
+\\\
 
-## 💡 使用场景
+### Knowledge Base Sync
 
-### 场景 1: 查看 n8n 文档
-→ 访问 http://localhost:3000
+Keep your workflow knowledge current:
 
-### 场景 2: 创建工作流
-→ 访问 http://localhost:5679
+\\\ash
+python auto_knowledge_updater.py
+\\\
 
-### 场景 3: 管理 Docker 容器
-→ 在 n8n 界面按 `Ctrl+Shift+M`
+## Chinese Documentation
 
-### 场景 4: 重启 n8n 服务
-→ 控制面板 → 点击 "🔄 重启 n8n"
+中文说明请查看 [安装说明.md](安装说明.md)
 
-## 📖 详细文档
+## Contributing
 
-- [安装说明](./安装说明.md) - 详细安装和配置
-- [快速开始](./快速开始.md) - 快速上手指南
-- [系统架构](./系统架构说明.md) - 技术架构详解
-- [Tampermonkey 教程](./docs/tutorials/Tampermonkey安装教程.md) - 浏览器插件安装
+Contributions welcome! Please read the issues and submit PRs.
 
-## 🛠️ 技术栈
+## License
 
-### 前端
-- React 18.2
-- TypeScript 5.0
-- Vite 5.0
+MIT License — see [LICENSE](LICENSE) file.
 
-### 后端
-- Python 3.x
-- Flask + Flask-CORS
-- Docker SDK
+## Star History
 
-### 基础设施
-- Docker (n8n 容器)
-- Tampermonkey (浏览器扩展)
-
-## 🤝 贡献
-
-欢迎贡献代码、报告问题或提出建议！
-
-## 📝 许可证
-
-MIT License
-
----
-
-**版本**: 2.0.0  
-**最后更新**: 2025-12-06  
-**架构**: React + n8n + Docker 三位一体
+[![Star History Chart](https://api.star-history.com/svg?repos=zenggaofeng001/n8n-ai-workflow-system&type=Date)](https://star-history.com/#zenggaofeng001/n8n-ai-workflow-system&type=Date)
